@@ -1,9 +1,10 @@
 """
 Posición de cada jugador desde las plantillas de FotMob.
 Lee los team_id de todos los data/*_latest.csv del repo y guarda:
-  data/positions.csv  -> player_id, position (código FotMob), grupo (POR/DEF/MED/DEL)
+  data/positions.csv  -> player_id, position (código FotMob), grupo (POR/DEF/MED/DEL),
+                         birth_date, age, height, market_value, country
 
-Sirve igual para fotmob-czech-1liga y fotmob-top5. La app de Streamlit lo usa
+Sirve igual para fotmob-czech-1liga, fotmob-top5 y fotmob-ligas (busca también en subcarpetas). La app de Streamlit lo usa
 para saber la posición de cada jugador.
 """
 import glob
@@ -46,6 +47,26 @@ def grupo(code):
     return "DEL"
 
 
+BIO = {}
+
+
+def bio(pid, o):
+    """Fecha de nacimiento, edad, altura, valor y país si vienen en el JSON del jugador."""
+    b = BIO.setdefault(pid, {})
+    dob = o.get("dateOfBirth") or o.get("birthDate")
+    if isinstance(dob, dict):
+        dob = dob.get("utcTime") or dob.get("date")
+    if dob and "birth_date" not in b:
+        b["birth_date"] = str(dob)[:10]
+    for src, dst in (("age", "age"), ("height", "height"), ("transferValue", "market_value"),
+                     ("marketValue", "market_value"), ("cname", "country")):
+        v = o.get(src)
+        if isinstance(v, dict):
+            v = v.get("value") or v.get("amount")
+        if v not in (None, "") and dst not in b:
+            b[dst] = v
+
+
 def plantilla(tid, pos, rol):
     def recorrer(o):
         if isinstance(o, dict):
@@ -54,6 +75,8 @@ def plantilla(tid, pos, rol):
                 code = primer_int(o.get("positionIds") or o.get("positionId"))
                 if pid and code:
                     pos.setdefault(pid, code)
+                if pid:
+                    bio(pid, o)
                 r = o.get("role")
                 r = (r.get("key") if isinstance(r, dict) else r) or ""
                 for k, g in ROLES.items():
@@ -93,7 +116,7 @@ def plantilla(tid, pos, rol):
 
 
 def main():
-    files = [f for f in glob.glob("data/*_latest.csv") if "teams" not in f]
+    files = [f for f in glob.glob("data/**/*_latest.csv", recursive=True) if "teams" not in f]
     teams = set()
     for f in files:
         d = pd.read_csv(f, usecols=lambda c: c == "team_id")
@@ -114,11 +137,14 @@ def main():
     df["position"] = df["player_id"].map(pos).astype("Int64")
     df["grupo"] = df["position"].map(lambda c: grupo(int(c)) if pd.notna(c) else None)
     df["grupo"] = df["grupo"].fillna(df["player_id"].map(rol))
+    for c in ("birth_date", "age", "height", "market_value", "country"):
+        df[c] = df["player_id"].map(lambda p: BIO.get(p, {}).get(c))
     if df.empty:
         raise SystemExit("No se encontró ninguna posición: revisa la respuesta de FotMob.")
     os.makedirs("data", exist_ok=True)
     df.to_csv(OUT, index=False)
-    print(f"Guardado {OUT}: {len(df)} jugadores ({df['position'].notna().sum()} con código), "
+    print(f"Guardado {OUT}: {len(df)} jugadores ({df['position'].notna().sum()} con código, "
+          f"{df['birth_date'].notna().sum()} con fecha de nacimiento, {df['age'].notna().sum()} con edad), "
           f"{fallos} equipos sin respuesta")
 
 
