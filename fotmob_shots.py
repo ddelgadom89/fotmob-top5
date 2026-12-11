@@ -29,7 +29,9 @@ def parse_shots(j):
             rows.append(dict(player_id=int_or_none(d.get("playerId")), player=d.get("playerName"),
                              team_id=int_or_none(d.get("teamId")), situation=str(d.get("situation") or ""),
                              shot_type=str(d.get("shotType") or ""), event=str(d.get("eventType") or ""),
-                             xg=d.get("expectedGoals"), own_goal=bool(d.get("isOwnGoal"))))
+                             xg=d.get("expectedGoals"), xgot=d.get("expectedGoalsOnTarget"),
+                             on_target=bool(d.get("isOnTarget")), x=d.get("x"), y=d.get("y"),
+                             minute=d.get("min"), own_goal=bool(d.get("isOwnGoal"))))
     return rows
 
 
@@ -61,6 +63,9 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     path = f"{OUT}/shots.csv"
     old = pd.read_csv(path) if os.path.exists(path) else pd.DataFrame(columns=["match_id"])
+    if len(old) and "x" not in old.columns:  # versión antigua sin coordenadas: se vuelve a descargar todo
+        print("shots.csv sin coordenadas: descargo la temporada otra vez.")
+        old = pd.DataFrame(columns=["match_id"])
     done = set(old["match_id"].astype(str))
     new_rows, nuevos, vacios = [], 0, 0
     for lg, lid in leagues.items():
@@ -76,7 +81,12 @@ def main():
             rows = parse_shots(j) if j else []
             if not rows:
                 vacios += 1
-                print(f"   {mid}: sin mapa de tiros")
+                print(f"   {mid}: sin mapa de tiros" + ("" if j else " (FotMob no respondió; se reintenta la próxima vez)"))
+                if j is None:  # bloqueo: no se marca como hecho
+                    nuevos += 1
+                    time.sleep(0.8)
+                    continue
+                # FotMob respondió pero no tiene mapa de tiros (liga sin datos): se marca como hecho
                 rows = [dict(player_id=None, situation="", shot_type="", event="", xg=None, own_goal=False)]
             for r in rows:
                 r.update(league=lg, match_id=mid, date=utc[:10])
@@ -86,9 +96,16 @@ def main():
                 print(f"   {nuevos} partidos…")
             time.sleep(0.8)
     sh = pd.concat([old, pd.DataFrame(new_rows)], ignore_index=True) if new_rows else old
+    if not sh.empty:
+        sh.to_csv(path, index=False)
     if sh.empty or sh["player_id"].dropna().empty:
-        raise SystemExit("No se ha podido leer ningún tiro: revisa el log.")
-    sh.to_csv(path, index=False)
+        # p. ej. Eslovaquia: FotMob no publica mapa de tiros. No es un error: se deja el fichero vacío.
+        pd.DataFrame(columns=["league", "player_id", "player", "shots", "goals", "headers", "hdr_goals", "hdr_xg",
+                              "sp_shots", "sp_goals", "sp_xg", "corner_goals", "fk_goals"]
+                     ).to_csv(f"{OUT}/player_shots.csv", index=False)
+        print(f"Sin tiros en {nuevos} partidos nuevos: FotMob no tiene mapa de tiros para esta liga "
+              f"o ha bloqueado las peticiones ({vacios} sin datos).")
+        return
     ps = summarise(sh)
     ps.to_csv(f"{OUT}/player_shots.csv", index=False)
     real = sh.dropna(subset=["player_id"])
