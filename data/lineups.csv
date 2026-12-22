@@ -15509,3 +15509,861 @@ match_id,team_id,team,formation,player_id,player,position_id,minutes,league,date
 5803026,8592.0,Marseille,4-2-3-1,956659.0,Himad Abdelli,85.0,90.0,ligue_1,2026-12-13
 5803026,8592.0,Marseille,4-2-3-1,1265963.0,Igor Paixão,87.0,90.0,ligue_1,2026-12-13
 5803026,8592.0,Marseille,4-2-3-1,844437.0,Amine Gouiri,115.0,90.0,ligue_1,2026-12-13
+5795567,9937.0,Brentford,4-2-3-1,776689.0,Caoimhín Kelleher,11.0,90.0,premier_league,2026-12-19
+5795567,9937.0,Brentford,4-2-3-1,1429912.0,Michael Kayode,32.0,90.0,premier_league,2026-12-19
+5795567,9937.0,Brentford,4-2-3-1,552718.0,Kristoffer Ajer,34.0,90.0,premier_league,2026-12-19
+5795567,9937.0,Brentford,4-2-3-1,919435.0,Sepp van den Berg,36.0,90.0,premier_league,2026-12-19
+5795567,9937.0,Brentford,4-2-3-1,1010426.0,Keane Lewis-Potter,38.0,63.0,premier_league,2026-12-19
+5795567,9937.0,Brentford,4-2-3-1,688273.0,Vitaly Janelt,64.0,90.0,premier_league,2026-12-19
+5795567,9937.0,Brentford,4-2-3-1,1185211.0,Mamadou Sangaré,66.0,63.0,premier_league,2026-12-19
+5795567,9937.0,Brentford,4-2-3-1,1250253.0,Dango Ouattara,83.0,63.0,premier_league,2026-12-19
+5795567,9937.0,Brentford,4-2-3-1,888912.0,Mikkel Damsgaard,85.0,33.0,premier_league,2026-12-19
+5795567,9937.0,Brentford,4-2-3-1,1171140.0,Jaidon Anthony,87.0,90.0,premier_league,2026-12-19
+5795567,9937.0,Brentford,4-2-3-1,1302005.0,Igor Thiago,115.0,81.0,premier_league,2026-12-19
+5795567,10261.0,Newcastle United,4-2-3-1,1186978.0,Lukás Hornícek,11.0,90.0,premier_league,2026-12-19
+5795567,10261.0,Newcastle United,4-2-3-1,1296763.0,Lewis Miley,32.0,90.0,premier_league,2026-12-19
+5795567,10261.0,Newcastle United,4-2-3-1,1137407.0,Malick Thiaw,34.0,90.0,premier_league,2026-12-19
+5795567,10261.0,Newcastle United,4-2-3-1,188058.0,Daniel Burn,36.0,59.0,premier_league,2026-12-19
+5795567,10261.0,Newcastle United,4-2-3-1,1197655.0,Lewis Hall,38.0,90.0,premier_league,2026-12-19
+5795567,10261.0,Newcastle United,4-2-3-1,1280132.0,Nico González,64.0,76.0,premier_league,2026-12-19
+5795567,10261.0,Newcastle United,4-2-3-1,1021929.0,Jacob Ramsey,66.0,90.0,premier_league,2026-12-19
+5795567,10261.0,Newcastle United,4-2-3-1,521148.0,Jacob Murphy,83.0,83.0,premier_league,2026-12-19
+5795567,10261.0,Newcastle United,4-2-3-1,535936.0,Joelinton,85.0,59.0,premier_league,2026-12-19
+5795567,10261.0,Newcastle United,4-2-3-1,760359.0,Harvey Barnes,87.0,90.0,premier_league,2026-12-19
+5795567,10261.0,Newcastle United,4-2-3-1,1444231.0,Matias Fernandez-Pardo,115.0,77.0,premier_league,2026-12-19
+5795565,8678.0,AFC Bournemouth,4-2-3-1,1067256.0,Djordje Petrović,11.0,90.0,premier_league,2026-12-19
+5795565,8678.0,AFC Bournemouth,4-2-3-1,160447.0,Adam Smith,32.0,66.0,premier_league,2026-12-19
+5795565,8678.0,AFC Bournemouth,4-2-3-1,959407.0,James Hill,34.0,90.0,premier_league,2026-12-19
+5795565,8678.0,AFC Bournemouth,4-2-3-1,1292092.0,António Silva,36.0,90.0,premier_league,2026-12-19
+5795565,8678.0,AFC Bournemouth,4-2-3-1,1177358.0,Adrien Truffert,38.0,90.0,premier_league,2026-12-19
+5795565,8678.0,AFC Bournemouth,4-2-3-1,729769.0,Tyler Adams,64.0,90.0,premier_league,2026-12-19
+5795565,8678.0,AFC Bournemouth,4-2-3-1,1233655.0,Alex Scott,66.0,57.0,premier_league,2026-12-19
+5795565,8678.0,AFC Bournemouth,4-2-3-1,1079557.0,Amine Adli,83.0,65.0,premier_league,2026-12-19
+5795565,8678.0,AFC Bournemouth,4-2-3-1,794253.0,Justin Kluivert,85.0,90.0,premier_league,2026-12-19
+5795565,8678.0,AFC Bournemouth,4-2-3-1,789630.0,Marcus Tavernier,87.0,81.0,premier_league,2026-12-19
+5795565,8678.0,AFC Bournemouth,4-2-3-1,1098096.0,Evanilson,115.0,65.0,premier_league,2026-12-19
+5795565,8669.0,Coventry City,3-4-2-1,1187236.0,Carl Rushworth,11.0,90.0,premier_league,2026-12-19
+5795565,8669.0,Coventry City,3-4-2-1,1161885.0,Bobby Thomas,33.0,90.0,premier_league,2026-12-19
+5795565,8669.0,Coventry City,3-4-2-1,1257648.0,Aurèle Amenda,35.0,64.0,premier_league,2026-12-19
+5795565,8669.0,Coventry City,3-4-2-1,711357.0,Ethan Pinnock,37.0,90.0,premier_league,2026-12-19
+5795565,8669.0,Coventry City,3-4-2-1,1074750.0,Milan van Ewijk,62.0,90.0,premier_league,2026-12-19
+5795565,8669.0,Coventry City,3-4-2-1,845985.0,Victor Torp,64.0,81.0,premier_league,2026-12-19
+5795565,8669.0,Coventry City,3-4-2-1,775355.0,Gustavo Hamer,66.0,90.0,premier_league,2026-12-19
+5795565,8669.0,Coventry City,3-4-2-1,1613300.0,Stephen Mfuni,68.0,90.0,premier_league,2026-12-19
+5795565,8669.0,Coventry City,3-4-2-1,1615927.0,Caleb Yirenkyi,84.0,46.0,premier_league,2026-12-19
+5795565,8669.0,Coventry City,3-4-2-1,1030830.0,Jack Rudoni,86.0,64.0,premier_league,2026-12-19
+5795565,8669.0,Coventry City,3-4-2-1,776184.0,Brandon Thomas-Asante,105.0,90.0,premier_league,2026-12-19
+5795570,8463.0,Leeds United,4-2-3-1,1187213.0,James Trafford,11.0,90.0,premier_league,2026-12-19
+5795570,8463.0,Leeds United,4-2-3-1,710158.0,James Justin,32.0,62.0,premier_league,2026-12-19
+5795570,8463.0,Leeds United,4-2-3-1,517346.0,Nico Elvedi,34.0,90.0,premier_league,2026-12-19
+5795570,8463.0,Leeds United,4-2-3-1,1250485.0,Tarik Muharemović,36.0,90.0,premier_league,2026-12-19
+5795570,8463.0,Leeds United,4-2-3-1,744494.0,Gabriel Gudmundsson,38.0,62.0,premier_league,2026-12-19
+5795570,8463.0,Leeds United,4-2-3-1,780432.0,Ethan Ampadu,64.0,90.0,premier_league,2026-12-19
+5795570,8463.0,Leeds United,4-2-3-1,935728.0,Ao Tanaka,66.0,62.0,premier_league,2026-12-19
+5795570,8463.0,Leeds United,4-2-3-1,789646.0,Jayden Bogle,83.0,90.0,premier_league,2026-12-19
+5795570,8463.0,Leeds United,4-2-3-1,820024.0,Sean Longstaff,85.0,90.0,premier_league,2026-12-19
+5795570,8463.0,Leeds United,4-2-3-1,494417.0,Harry Wilson,87.0,88.0,premier_league,2026-12-19
+5795570,8463.0,Leeds United,4-2-3-1,612150.0,Dominic Calvert-Lewin,115.0,90.0,premier_league,2026-12-19
+5795570,9879.0,Fulham,3-4-2-1,215168.0,Bernd Leno,11.0,90.0,premier_league,2026-12-19
+5795570,9879.0,Fulham,3-4-2-1,469804.0,Kenny Tete,33.0,90.0,premier_league,2026-12-19
+5795570,9879.0,Fulham,3-4-2-1,1073980.0,David Affengruber,35.0,82.0,premier_league,2026-12-19
+5795570,9879.0,Fulham,3-4-2-1,877401.0,Calvin Bassey,37.0,90.0,premier_league,2026-12-19
+5795570,9879.0,Fulham,3-4-2-1,465750.0,Timothy Castagne,62.0,82.0,premier_league,2026-12-19
+5795570,9879.0,Fulham,3-4-2-1,540963.0,Sander Berge,64.0,90.0,premier_league,2026-12-19
+5795570,9879.0,Fulham,3-4-2-1,1281452.0,Shea Charles,66.0,90.0,premier_league,2026-12-19
+5795570,9879.0,Fulham,3-4-2-1,662428.0,Antonee Robinson,68.0,90.0,premier_league,2026-12-19
+5795570,9879.0,Fulham,3-4-2-1,182962.0,Tom Cairney,84.0,46.0,premier_league,2026-12-19
+5795570,9879.0,Fulham,3-4-2-1,604785.0,Alex Iwobi,86.0,68.0,premier_league,2026-12-19
+5795570,9879.0,Fulham,3-4-2-1,1128945.0,Rodrigo Muniz,105.0,68.0,premier_league,2026-12-19
+5795572,8456.0,Manchester City,4-2-3-1,618878.0,Gianluigi Donnarumma,11.0,90.0,premier_league,2026-12-19
+5795572,8456.0,Manchester City,4-2-3-1,1362998.0,Abdukodir Khusanov,32.0,90.0,premier_league,2026-12-19
+5795572,8456.0,Manchester City,4-2-3-1,614006.0,Rúben Dias,34.0,83.0,premier_league,2026-12-19
+5795572,8456.0,Manchester City,4-2-3-1,844425.0,Marc Guéhi,36.0,90.0,premier_league,2026-12-19
+5795572,8456.0,Manchester City,4-2-3-1,1070712.0,Joško Gvardiol,38.0,90.0,premier_league,2026-12-19
+5795572,8456.0,Manchester City,4-2-3-1,1137705.0,Enzo Fernández,64.0,78.0,premier_league,2026-12-19
+5795572,8456.0,Manchester City,4-2-3-1,1089691.0,Elliot Anderson,66.0,83.0,premier_league,2026-12-19
+5795572,8456.0,Manchester City,4-2-3-1,965764.0,Iliman Ndiaye,83.0,78.0,premier_league,2026-12-19
+5795572,8456.0,Manchester City,4-2-3-1,1104053.0,Rayan Cherki,85.0,83.0,premier_league,2026-12-19
+5795572,8456.0,Manchester City,4-2-3-1,942368.0,Jérémy Doku,87.0,90.0,premier_league,2026-12-19
+5795572,8456.0,Manchester City,4-2-3-1,737066.0,Erling Haaland,115.0,90.0,premier_league,2026-12-19
+5795572,8667.0,Hull City,5-3-2,1072068.0,Konstantinos Tzolakis,11.0,90.0,premier_league,2026-12-19
+5795572,8667.0,Hull City,5-3-2,410836.0,Semi Ajayi,33.0,90.0,premier_league,2026-12-19
+5795572,8667.0,Hull City,5-3-2,295062.0,John Egan,35.0,83.0,premier_league,2026-12-19
+5795572,8667.0,Hull City,5-3-2,1428427.0,Nobel Mendy,37.0,90.0,premier_league,2026-12-19
+5795572,8667.0,Hull City,5-3-2,1214915.0,Brooke Norton-Cuffy,51.0,83.0,premier_league,2026-12-19
+5795572,8667.0,Hull City,5-3-2,709148.0,Lewie Coyle,59.0,46.0,premier_league,2026-12-19
+5795572,8667.0,Hull City,5-3-2,280507.0,Matt Crooks,73.0,74.0,premier_league,2026-12-19
+5795572,8667.0,Hull City,5-3-2,1137106.0,Lucas Gourna-Douath,75.0,90.0,premier_league,2026-12-19
+5795572,8667.0,Hull City,5-3-2,807930.0,Regan Slater,77.0,90.0,premier_league,2026-12-19
+5795572,8667.0,Hull City,5-3-2,1231090.0,Mohamed Belloumi,104.0,90.0,premier_league,2026-12-19
+5795572,8667.0,Hull City,5-3-2,812982.0,Sorba Thomas,106.0,46.0,premier_league,2026-12-19
+5795571,8650.0,Liverpool,4-2-3-1,319784.0,Alisson Becker,11.0,90.0,premier_league,2026-12-19
+5795571,8650.0,Liverpool,4-2-3-1,846005.0,Dominik Szoboszlai,32.0,78.0,premier_league,2026-12-19
+5795571,8650.0,Liverpool,4-2-3-1,921253.0,Ronald Araujo,34.0,90.0,premier_league,2026-12-19
+5795571,8650.0,Liverpool,4-2-3-1,1473534.0,Jérémy Jacquet,36.0,90.0,premier_league,2026-12-19
+5795571,8650.0,Liverpool,4-2-3-1,1195281.0,Miloš Kerkez,38.0,90.0,premier_league,2026-12-19
+5795571,8650.0,Liverpool,4-2-3-1,831489.0,Alexis Mac Allister,64.0,90.0,premier_league,2026-12-19
+5795571,8650.0,Liverpool,4-2-3-1,1436258.0,Trey Nyoni,66.0,90.0,premier_league,2026-12-19
+5795571,8650.0,Liverpool,4-2-3-1,1297165.0,Bradley Barcola,83.0,88.0,premier_league,2026-12-19
+5795571,8650.0,Liverpool,4-2-3-1,1152455.0,Florian Wirtz,85.0,90.0,premier_league,2026-12-19
+5795571,8650.0,Liverpool,4-2-3-1,806552.0,Cody Gakpo,87.0,88.0,premier_league,2026-12-19
+5795571,8650.0,Liverpool,4-2-3-1,690107.0,Alexander Isak,115.0,77.0,premier_league,2026-12-19
+5795571,8586.0,Tottenham Hotspur,4-2-3-1,1341475.0,Antonín Kinský,11.0,90.0,premier_league,2026-12-19
+5795571,8586.0,Tottenham Hotspur,4-2-3-1,941573.0,Pedro Porro,32.0,89.0,premier_league,2026-12-19
+5795571,8586.0,Tottenham Hotspur,4-2-3-1,974618.0,Jan Paul van Hecke,34.0,90.0,premier_league,2026-12-19
+5795571,8586.0,Tottenham Hotspur,4-2-3-1,1097466.0,Micky van de Ven,36.0,90.0,premier_league,2026-12-19
+5795571,8586.0,Tottenham Hotspur,4-2-3-1,357880.0,Andrew Robertson,38.0,71.0,premier_league,2026-12-19
+5795571,8586.0,Tottenham Hotspur,4-2-3-1,867414.0,Sandro Tonali,64.0,90.0,premier_league,2026-12-19
+5795571,8586.0,Tottenham Hotspur,4-2-3-1,1356312.0,Mateus Fernandes,66.0,90.0,premier_league,2026-12-19
+5795571,8586.0,Tottenham Hotspur,4-2-3-1,891743.0,Mohammed Kudus,83.0,90.0,premier_league,2026-12-19
+5795571,8586.0,Tottenham Hotspur,4-2-3-1,493165.0,James Maddison,85.0,90.0,premier_league,2026-12-19
+5795571,8586.0,Tottenham Hotspur,4-2-3-1,1288111.0,Mathys Tel,87.0,71.0,premier_league,2026-12-19
+5795571,8586.0,Tottenham Hotspur,4-2-3-1,591734.0,Dominic Solanke,115.0,89.0,premier_league,2026-12-19
+5795568,10204.0,Brighton & Hove Albion,4-2-3-1,1131987.0,Bart Verbruggen,11.0,90.0,premier_league,2026-12-20
+5795568,10204.0,Brighton & Hove Albion,4-2-3-1,774448.0,Ferdi Kadıoğlu,32.0,87.0,premier_league,2026-12-20
+5795568,10204.0,Brighton & Hove Albion,4-2-3-1,1413996.0,Luka Vušković,34.0,90.0,premier_league,2026-12-20
+5795568,10204.0,Brighton & Hove Albion,4-2-3-1,796974.0,Pascal Struijk,36.0,90.0,premier_league,2026-12-20
+5795568,10204.0,Brighton & Hove Albion,4-2-3-1,613715.0,Olivier Boscagli,38.0,90.0,premier_league,2026-12-20
+5795568,10204.0,Brighton & Hove Albion,4-2-3-1,1586552.0,Chema Andrés,64.0,90.0,premier_league,2026-12-20
+5795568,10204.0,Brighton & Hove Albion,4-2-3-1,167008.0,Pascal Groß,66.0,90.0,premier_league,2026-12-20
+5795568,10204.0,Brighton & Hove Albion,4-2-3-1,1354561.0,Diego Gómez,83.0,80.0,premier_league,2026-12-20
+5795568,10204.0,Brighton & Hove Albion,4-2-3-1,1251334.0,Jack Hinshelwood,85.0,74.0,premier_league,2026-12-20
+5795568,10204.0,Brighton & Hove Albion,4-2-3-1,1134871.0,Maxim De Cuyper,87.0,87.0,premier_league,2026-12-20
+5795568,10204.0,Brighton & Hove Albion,4-2-3-1,1561249.0,Charalampos Kostoulas,115.0,80.0,premier_league,2026-12-20
+5795568,9902.0,Ipswich Town,3-4-2-1,512013.0,Christian Walton,11.0,90.0,premier_league,2026-12-20
+5795568,9902.0,Ipswich Town,3-4-2-1,789578.0,Dara O'Shea,33.0,90.0,premier_league,2026-12-20
+5795568,9902.0,Ipswich Town,3-4-2-1,696443.0,Issa Diop,35.0,90.0,premier_league,2026-12-20
+5795568,9902.0,Ipswich Town,3-4-2-1,1079103.0,Jacob Greaves,37.0,90.0,premier_league,2026-12-20
+5795568,9902.0,Ipswich Town,3-4-2-1,1343053.0,Abdoul Ouattara,62.0,90.0,premier_league,2026-12-20
+5795568,9902.0,Ipswich Town,3-4-2-1,797594.0,Azor Matusiwa,64.0,90.0,premier_league,2026-12-20
+5795568,9902.0,Ipswich Town,3-4-2-1,793255.0,Florentino,66.0,80.0,premier_league,2026-12-20
+5795568,9902.0,Ipswich Town,3-4-2-1,980381.0,Leif Davis,68.0,20.0,premier_league,2026-12-20
+5795568,9902.0,Ipswich Town,3-4-2-1,728765.0,Daizen Maeda,84.0,62.0,premier_league,2026-12-20
+5795568,9902.0,Ipswich Town,3-4-2-1,1073742.0,Julio Enciso,86.0,80.0,premier_league,2026-12-20
+5795568,9902.0,Ipswich Town,3-4-2-1,873559.0,Zian Flemming,105.0,63.0,premier_league,2026-12-20
+5795573,10203.0,Nottingham Forest,3-4-2-1,181069.0,Matz Sels,11.0,90.0,premier_league,2026-12-20
+5795573,10203.0,Nottingham Forest,3-4-2-1,1391209.0,Jair Cunha,33.0,90.0,premier_league,2026-12-20
+5795573,10203.0,Nottingham Forest,3-4-2-1,766611.0,Nikola Milenković,35.0,90.0,premier_league,2026-12-20
+5795573,10203.0,Nottingham Forest,3-4-2-1,1425182.0,Ousmane Diomande,37.0,90.0,premier_league,2026-12-20
+5795573,10203.0,Nottingham Forest,3-4-2-1,859282.0,Daniel Muñoz,62.0,90.0,premier_league,2026-12-20
+5795573,10203.0,Nottingham Forest,3-4-2-1,620027.0,Xaver Schlager,64.0,78.0,premier_league,2026-12-20
+5795573,10203.0,Nottingham Forest,3-4-2-1,795371.0,Ibrahim Sangaré,66.0,90.0,premier_league,2026-12-20
+5795573,10203.0,Nottingham Forest,3-4-2-1,1155130.0,Luca Netz,68.0,84.0,premier_league,2026-12-20
+5795573,10203.0,Nottingham Forest,3-4-2-1,1022649.0,Dan Ndoye,84.0,77.0,premier_league,2026-12-20
+5795573,10203.0,Nottingham Forest,3-4-2-1,789502.0,Morgan Gibbs-White,86.0,90.0,premier_league,2026-12-20
+5795573,10203.0,Nottingham Forest,3-4-2-1,1113903.0,Liam Delap,105.0,68.0,premier_league,2026-12-20
+5795573,8668.0,Everton,4-2-3-1,303919.0,Jordan Pickford,11.0,90.0,premier_league,2026-12-20
+5795573,8668.0,Everton,4-2-3-1,1210384.0,Merlin Röhl,32.0,46.0,premier_league,2026-12-20
+5795573,8668.0,Everton,4-2-3-1,243138.0,James Tarkowski,34.0,90.0,premier_league,2026-12-20
+5795573,8668.0,Everton,4-2-3-1,1030829.0,Jarrad Branthwaite,36.0,90.0,premier_league,2026-12-20
+5795573,8668.0,Everton,4-2-3-1,874025.0,Vitaliy Mykolenko,38.0,84.0,premier_league,2026-12-20
+5795573,8668.0,Everton,4-2-3-1,950474.0,James Garner,64.0,90.0,premier_league,2026-12-20
+5795573,8668.0,Everton,4-2-3-1,982394.0,Hayden Hackney,66.0,46.0,premier_league,2026-12-20
+5795573,8668.0,Everton,4-2-3-1,1292833.0,Tyler Dibling,83.0,46.0,premier_league,2026-12-20
+5795573,8668.0,Everton,4-2-3-1,886016.0,Kiernan Dewsbury-Hall,85.0,90.0,premier_league,2026-12-20
+5795573,8668.0,Everton,4-2-3-1,1424875.0,Tyrique George,87.0,90.0,premier_league,2026-12-20
+5795573,8668.0,Everton,4-2-3-1,1398392.0,Thierno Barry,115.0,90.0,premier_league,2026-12-20
+5795574,8472.0,Sunderland,3-4-2-1,1125720.0,Robin Roefs,11.0,90.0,premier_league,2026-12-20
+5795574,8472.0,Sunderland,3-4-2-1,602304.0,Nordi Mukiele,33.0,90.0,premier_league,2026-12-20
+5795574,8472.0,Sunderland,3-4-2-1,754126.0,Kevin Danso,35.0,90.0,premier_league,2026-12-20
+5795574,8472.0,Sunderland,3-4-2-1,480253.0,Luke O'Nien,37.0,90.0,premier_league,2026-12-20
+5795574,8472.0,Sunderland,3-4-2-1,277771.0,Thomas Meunier,62.0,90.0,premier_league,2026-12-20
+5795574,8472.0,Sunderland,3-4-2-1,1285866.0,Habib Diarra,64.0,77.0,premier_league,2026-12-20
+5795574,8472.0,Sunderland,3-4-2-1,1811265.0,Jules Ahoka,66.0,90.0,premier_league,2026-12-20
+5795574,8472.0,Sunderland,3-4-2-1,600524.0,Reinildo,68.0,90.0,premier_league,2026-12-20
+5795574,8472.0,Sunderland,3-4-2-1,1067763.0,Trai Hume,84.0,90.0,premier_league,2026-12-20
+5795574,8472.0,Sunderland,3-4-2-1,1287010.0,Nilson Angulo,86.0,90.0,premier_league,2026-12-20
+5795574,8472.0,Sunderland,3-4-2-1,1421003.0,Timur Tuterov,105.0,63.0,premier_league,2026-12-20
+5795574,9826.0,Crystal Palace,3-4-2-1,719330.0,Dean Henderson,11.0,90.0,premier_league,2026-12-20
+5795574,9826.0,Crystal Palace,3-4-2-1,950829.0,Chris Richards,33.0,90.0,premier_league,2026-12-20
+5795574,9826.0,Crystal Palace,3-4-2-1,696646.0,Axel Disasi,35.0,90.0,premier_league,2026-12-20
+5795574,9826.0,Crystal Palace,3-4-2-1,466672.0,Jefferson Lerma,37.0,90.0,premier_league,2026-12-20
+5795574,9826.0,Crystal Palace,3-4-2-1,952095.0,Óscar Mingueza,62.0,90.0,premier_league,2026-12-20
+5795574,9826.0,Crystal Palace,3-4-2-1,1296650.0,Adam Wharton,64.0,90.0,premier_league,2026-12-20
+5795574,9826.0,Crystal Palace,3-4-2-1,621515.0,Daichi Kamada,66.0,90.0,premier_league,2026-12-20
+5795574,9826.0,Crystal Palace,3-4-2-1,672469.0,Ben Chilwell,68.0,80.0,premier_league,2026-12-20
+5795574,9826.0,Crystal Palace,3-4-2-1,1329007.0,Darío Osorio,84.0,46.0,premier_league,2026-12-20
+5795574,9826.0,Crystal Palace,3-4-2-1,1047676.0,Yéremi Pino,86.0,80.0,premier_league,2026-12-20
+5795574,9826.0,Crystal Palace,3-4-2-1,706297.0,Jean-Philippe Mateta,105.0,90.0,premier_league,2026-12-20
+5795566,9825.0,Arsenal,4-2-3-1,562727.0,David Raya,11.0,90.0,premier_league,2026-12-20
+5795566,9825.0,Arsenal,4-2-3-1,776151.0,Ben White,32.0,75.0,premier_league,2026-12-20
+5795566,9825.0,Arsenal,4-2-3-1,710159.0,Ezri Konsa,34.0,90.0,premier_league,2026-12-20
+5795566,9825.0,Arsenal,4-2-3-1,795179.0,Gabriel,36.0,90.0,premier_league,2026-12-20
+5795566,9825.0,Arsenal,4-2-3-1,1137667.0,Piero Hincapié,38.0,90.0,premier_league,2026-12-20
+5795566,9825.0,Arsenal,4-2-3-1,654096.0,Declan Rice,64.0,90.0,premier_league,2026-12-20
+5795566,9825.0,Arsenal,4-2-3-1,850354.0,Bruno Guimarães,66.0,83.0,premier_league,2026-12-20
+5795566,9825.0,Arsenal,4-2-3-1,1084981.0,Noni Madueke,83.0,75.0,premier_league,2026-12-20
+5795566,9825.0,Arsenal,4-2-3-1,534670.0,Martin Ødegaard,85.0,83.0,premier_league,2026-12-20
+5795566,9825.0,Arsenal,4-2-3-1,1157237.0,Christos Tzolis,87.0,90.0,premier_league,2026-12-20
+5795566,9825.0,Arsenal,4-2-3-1,749736.0,Kai Havertz,115.0,90.0,premier_league,2026-12-20
+5795566,10260.0,Manchester United,4-2-3-1,1178602.0,Senne Lammens,11.0,90.0,premier_league,2026-12-20
+5795566,10260.0,Manchester United,4-2-3-1,775539.0,Noussair Mazraoui,32.0,89.0,premier_league,2026-12-20
+5795566,10260.0,Manchester United,4-2-3-1,255610.0,Harry Maguire,34.0,90.0,premier_league,2026-12-20
+5795566,10260.0,Manchester United,4-2-3-1,362694.0,Luke Shaw,36.0,90.0,premier_league,2026-12-20
+5795566,10260.0,Manchester United,4-2-3-1,751550.0,Diogo Dalot,38.0,90.0,premier_league,2026-12-20
+5795566,10260.0,Manchester United,4-2-3-1,1372921.0,Andrey Santos,64.0,66.0,premier_league,2026-12-20
+5795566,10260.0,Manchester United,4-2-3-1,1292810.0,Kobbie Mainoo,66.0,79.0,premier_league,2026-12-20
+5795566,10260.0,Manchester United,4-2-3-1,923312.0,Bryan Mbeumo,83.0,78.0,premier_league,2026-12-20
+5795566,10260.0,Manchester United,4-2-3-1,422685.0,Bruno Fernandes,85.0,90.0,premier_league,2026-12-20
+5795566,10260.0,Manchester United,4-2-3-1,750032.0,Mason Mount,87.0,46.0,premier_league,2026-12-20
+5795566,10260.0,Manchester United,4-2-3-1,696365.0,Marcus Rashford,115.0,90.0,premier_league,2026-12-20
+5795569,8455.0,Chelsea,4-2-3-1,268375.0,Emiliano Martínez,11.0,90.0,premier_league,2026-12-21
+5795569,8455.0,Chelsea,4-2-3-1,1197250.0,Malo Gusto,32.0,62.0,premier_league,2026-12-21
+5795569,8455.0,Chelsea,4-2-3-1,1400216.0,Josh Acheampong,34.0,90.0,premier_league,2026-12-21
+5795569,8455.0,Chelsea,4-2-3-1,1096400.0,Levi Colwill,36.0,90.0,premier_league,2026-12-21
+5795569,8455.0,Chelsea,4-2-3-1,988805.0,Pep Chavarría,38.0,80.0,premier_league,2026-12-21
+5795569,8455.0,Chelsea,4-2-3-1,1137668.0,Moisés Caicedo,64.0,90.0,premier_league,2026-12-21
+5795569,8455.0,Chelsea,4-2-3-1,1190867.0,Roméo Lavia,66.0,62.0,premier_league,2026-12-21
+5795569,8455.0,Chelsea,4-2-3-1,1580774.0,Estêvão,83.0,90.0,premier_league,2026-12-21
+5795569,8455.0,Chelsea,4-2-3-1,883080.0,Morgan Rogers,85.0,90.0,premier_league,2026-12-21
+5795569,8455.0,Chelsea,4-2-3-1,843040.0,Pedro Neto,87.0,90.0,premier_league,2026-12-21
+5795569,8455.0,Chelsea,4-2-3-1,113836.0,Danny Welbeck,115.0,90.0,premier_league,2026-12-21
+5795569,10252.0,Aston Villa,4-2-3-1,1053679.0,Zion Suzuki,11.0,90.0,premier_league,2026-12-21
+5795569,10252.0,Aston Villa,4-2-3-1,729731.0,Matty Cash,32.0,78.0,premier_league,2026-12-21
+5795569,10252.0,Aston Villa,4-2-3-1,966021.0,Taylor Harwood-Bellis,34.0,90.0,premier_league,2026-12-21
+5795569,10252.0,Aston Villa,4-2-3-1,792645.0,Pau Torres,36.0,90.0,premier_league,2026-12-21
+5795569,10252.0,Aston Villa,4-2-3-1,966026.0,Ian Maatsen,38.0,90.0,premier_league,2026-12-21
+5795569,10252.0,Aston Villa,4-2-3-1,816325.0,Boubacar Kamara,64.0,90.0,premier_league,2026-12-21
+5795569,10252.0,Aston Villa,4-2-3-1,1174672.0,João Gomes,66.0,90.0,premier_league,2026-12-21
+5795569,10252.0,Aston Villa,4-2-3-1,1656860.0,Alysson Edward,83.0,73.0,premier_league,2026-12-21
+5795569,10252.0,Aston Villa,4-2-3-1,356406.0,John McGinn,85.0,88.0,premier_league,2026-12-21
+5795569,10252.0,Aston Villa,4-2-3-1,1520063.0,Johan Manzambi,87.0,78.0,premier_league,2026-12-21
+5795569,10252.0,Aston Villa,4-2-3-1,1197347.0,Nicolas Jackson,115.0,88.0,premier_league,2026-12-21
+5868179,8302.0,Sevilla,4-2-3-1,304355.0,Odysseas Vlachodimos,11.0,90.0,laliga,2026-12-19
+5868179,8302.0,Sevilla,4-2-3-1,1102289.0,Juan Iglesias,32.0,90.0,laliga,2026-12-19
+5868179,8302.0,Sevilla,4-2-3-1,1334767.0,Andrés López,34.0,90.0,laliga,2026-12-19
+5868179,8302.0,Sevilla,4-2-3-1,1327489.0,Kike Salas,36.0,90.0,laliga,2026-12-19
+5868179,8302.0,Sevilla,4-2-3-1,659490.0,Gabriel Suazo,38.0,90.0,laliga,2026-12-19
+5868179,8302.0,Sevilla,4-2-3-1,954621.0,Youssouf Fofana,64.0,90.0,laliga,2026-12-19
+5868179,8302.0,Sevilla,4-2-3-1,971790.0,Lucien Agoumé,66.0,85.0,laliga,2026-12-19
+5868179,8302.0,Sevilla,4-2-3-1,860752.0,Rubén Vargas,83.0,73.0,laliga,2026-12-19
+5868179,8302.0,Sevilla,4-2-3-1,678192.0,Jon Guridi,85.0,73.0,laliga,2026-12-19
+5868179,8302.0,Sevilla,4-2-3-1,942358.0,Félix Correia,87.0,85.0,laliga,2026-12-19
+5868179,8302.0,Sevilla,4-2-3-1,1399218.0,Robbie Ure,115.0,66.0,laliga,2026-12-19
+5868179,8696.0,Racing Santander,4-2-3-1,1280020.0,Julen Agirrezabala,11.0,90.0,laliga,2026-12-19
+5868179,8696.0,Racing Santander,4-2-3-1,1670161.0,Jorge Salinas,32.0,90.0,laliga,2026-12-19
+5868179,8696.0,Racing Santander,4-2-3-1,1644302.0,Pedro Felipe,34.0,90.0,laliga,2026-12-19
+5868179,8696.0,Racing Santander,4-2-3-1,1212179.0,Facundo González,36.0,46.0,laliga,2026-12-19
+5868179,8696.0,Racing Santander,4-2-3-1,1329406.0,Jeanuël Belocian,38.0,90.0,laliga,2026-12-19
+5868179,8696.0,Racing Santander,4-2-3-1,967871.0,Iván Martín,64.0,90.0,laliga,2026-12-19
+5868179,8696.0,Racing Santander,4-2-3-1,777028.0,André Almeida,66.0,90.0,laliga,2026-12-19
+5868179,8696.0,Racing Santander,4-2-3-1,1586390.0,Iker Luque,83.0,46.0,laliga,2026-12-19
+5868179,8696.0,Racing Santander,4-2-3-1,150649.0,Sergio Canales,85.0,58.0,laliga,2026-12-19
+5868179,8696.0,Racing Santander,4-2-3-1,889229.0,Iñigo Vicente,87.0,75.0,laliga,2026-12-19
+5868179,8696.0,Racing Santander,4-2-3-1,1640985.0,Yassir Zabiri,115.0,85.0,laliga,2026-12-19
+5868180,10267.0,Valencia,4-2-3-1,254241.0,Stole Dimitrievski,11.0,90.0,laliga,2026-12-19
+5868180,10267.0,Valencia,4-2-3-1,673356.0,Pablo Maffeo,32.0,58.0,laliga,2026-12-19
+5868180,10267.0,Valencia,4-2-3-1,1311985.0,César Tárrega,34.0,90.0,laliga,2026-12-19
+5868180,10267.0,Valencia,4-2-3-1,896402.0,José Copete,36.0,64.0,laliga,2026-12-19
+5868180,10267.0,Valencia,4-2-3-1,391058.0,José Gayà,38.0,75.0,laliga,2026-12-19
+5868180,10267.0,Valencia,4-2-3-1,800615.0,Filip Ugrinic,64.0,90.0,laliga,2026-12-19
+5868180,10267.0,Valencia,4-2-3-1,586768.0,Guido Rodríguez,66.0,75.0,laliga,2026-12-19
+5868180,10267.0,Valencia,4-2-3-1,638070.0,Luis Rioja,83.0,57.0,laliga,2026-12-19
+5868180,10267.0,Valencia,4-2-3-1,1284429.0,Javier Guerra,85.0,90.0,laliga,2026-12-19
+5868180,10267.0,Valencia,4-2-3-1,704151.0,Arnaut Danjuma,87.0,90.0,laliga,2026-12-19
+5868180,10267.0,Valencia,4-2-3-1,590494.0,Umar Sadiq,115.0,90.0,laliga,2026-12-19
+5868180,8558.0,Espanyol,3-4-2-1,1184772.0,Ángel Fortuño,11.0,90.0,laliga,2026-12-19
+5868180,8558.0,Espanyol,3-4-2-1,1279557.0,Clemens Riedel,33.0,90.0,laliga,2026-12-19
+5868180,8558.0,Espanyol,3-4-2-1,955204.0,Vanja Drkušić,35.0,84.0,laliga,2026-12-19
+5868180,8558.0,Espanyol,3-4-2-1,1393669.0,Quilindschy Hartman,37.0,90.0,laliga,2026-12-19
+5868180,8558.0,Espanyol,3-4-2-1,1208708.0,Omar El Hilali,62.0,90.0,laliga,2026-12-19
+5868180,8558.0,Espanyol,3-4-2-1,750031.0,Pol Lozano,64.0,90.0,laliga,2026-12-19
+5868180,8558.0,Espanyol,3-4-2-1,837089.0,Edu Expósito,66.0,73.0,laliga,2026-12-19
+5868180,8558.0,Espanyol,3-4-2-1,1727689.0,Roger Hinojo,68.0,90.0,laliga,2026-12-19
+5868180,8558.0,Espanyol,3-4-2-1,1427828.0,Javi Hernández,84.0,80.0,laliga,2026-12-19
+5868180,8558.0,Espanyol,3-4-2-1,1202525.0,Bryan Zaragoza,86.0,73.0,laliga,2026-12-19
+5868180,8558.0,Espanyol,3-4-2-1,1252373.0,Roberto Fernández,105.0,80.0,laliga,2026-12-19
+5868177,8371.0,Osasuna,4-2-3-1,683762.0,Sergio Herrera,11.0,90.0,laliga,2026-12-19
+5868177,8371.0,Osasuna,4-2-3-1,763970.0,Valentin Rosier,32.0,90.0,laliga,2026-12-19
+5868177,8371.0,Osasuna,4-2-3-1,814663.0,Alejandro Catena,34.0,90.0,laliga,2026-12-19
+5868177,8371.0,Osasuna,4-2-3-1,1187734.0,Flavien Boyomo,36.0,90.0,laliga,2026-12-19
+5868177,8371.0,Osasuna,4-2-3-1,488718.0,Diego Rico,38.0,90.0,laliga,2026-12-19
+5868177,8371.0,Osasuna,4-2-3-1,921825.0,Jon Moncayola,64.0,83.0,laliga,2026-12-19
+5868177,8371.0,Osasuna,4-2-3-1,262592.0,Moi Gómez,66.0,46.0,laliga,2026-12-19
+5868177,8371.0,Osasuna,4-2-3-1,384413.0,Rubén García,83.0,71.0,laliga,2026-12-19
+5868177,8371.0,Osasuna,4-2-3-1,1054786.0,Aimar Oroz,85.0,90.0,laliga,2026-12-19
+5868177,8371.0,Osasuna,4-2-3-1,1169596.0,Raúl Moro,87.0,71.0,laliga,2026-12-19
+5868177,8371.0,Osasuna,4-2-3-1,251269.0,Ante Budimir,115.0,83.0,laliga,2026-12-19
+5868177,10205.0,Villarreal,4-4-2,1187044.0,Luíz Júnior,11.0,90.0,laliga,2026-12-19
+5868177,10205.0,Villarreal,4-4-2,1338696.0,Alex Freeman,32.0,86.0,laliga,2026-12-19
+5868177,10205.0,Villarreal,4-4-2,1407468.0,Santiago Mouriño,34.0,90.0,laliga,2026-12-19
+5868177,10205.0,Villarreal,4-4-2,922877.0,Logan Costa,36.0,90.0,laliga,2026-12-19
+5868177,10205.0,Villarreal,4-4-2,1059657.0,Sergi Cardona,38.0,90.0,laliga,2026-12-19
+5868177,10205.0,Villarreal,4-4-2,575735.0,Nicolas Pépé,72.0,58.0,laliga,2026-12-19
+5868177,10205.0,Villarreal,4-4-2,844544.0,Pape Gueye,74.0,90.0,laliga,2026-12-19
+5868177,10205.0,Villarreal,4-4-2,671865.0,Santi Comesaña,76.0,68.0,laliga,2026-12-19
+5868177,10205.0,Villarreal,4-4-2,1395964.0,Carlos Romero,78.0,58.0,laliga,2026-12-19
+5868177,10205.0,Villarreal,4-4-2,1184694.0,Alberto Moleiro,104.0,67.0,laliga,2026-12-19
+5868177,10205.0,Villarreal,4-4-2,1117069.0,Georges Mikautadze,106.0,90.0,laliga,2026-12-19
+5868175,8634.0,Barcelona,4-3-3,1167220.0,Joan García,11.0,63.0,laliga,2026-12-19
+5868175,8634.0,Barcelona,4-3-3,705450.0,Jules Koundé,32.0,90.0,laliga,2026-12-19
+5868175,8634.0,Barcelona,4-3-3,1532137.0,Pau Cubarsí,34.0,90.0,laliga,2026-12-19
+5868175,8634.0,Barcelona,4-3-3,940573.0,Eric García,36.0,90.0,laliga,2026-12-19
+5868175,8634.0,Barcelona,4-3-3,1598982.0,Gerard Martín,38.0,90.0,laliga,2026-12-19
+5868175,8634.0,Barcelona,4-3-3,1404415.0,Fermín López,73.0,82.0,laliga,2026-12-19
+5868175,8634.0,Barcelona,4-3-3,675088.0,Rodri,75.0,90.0,laliga,2026-12-19
+5868175,8634.0,Barcelona,4-3-3,614834.0,Dani Olmo,77.0,72.0,laliga,2026-12-19
+5868175,8634.0,Barcelona,4-3-3,959594.0,Karim Adeyemi,103.0,46.0,laliga,2026-12-19
+5868175,8634.0,Barcelona,4-3-3,696679.0,Raphinha,105.0,72.0,laliga,2026-12-19
+5868175,8634.0,Barcelona,4-3-3,906937.0,Anthony Gordon,107.0,90.0,laliga,2026-12-19
+5868175,8560.0,Real Sociedad,4-4-2,616539.0,Alex Remiro,11.0,90.0,laliga,2026-12-19
+5868175,8560.0,Real Sociedad,4-4-2,1490110.0,Héctor Fort,32.0,90.0,laliga,2026-12-19
+5868175,8560.0,Real Sociedad,4-4-2,1523234.0,Jon Martín,34.0,90.0,laliga,2026-12-19
+5868175,8560.0,Real Sociedad,4-4-2,1426170.0,Mamadou Sarr,36.0,90.0,laliga,2026-12-19
+5868175,8560.0,Real Sociedad,4-4-2,844477.0,Sergio Gómez,38.0,90.0,laliga,2026-12-19
+5868175,8560.0,Real Sociedad,4-4-2,848289.0,Takefusa Kubo,72.0,57.0,laliga,2026-12-19
+5868175,8560.0,Real Sociedad,4-4-2,1323827.0,Jon Gorrotxategi,74.0,46.0,laliga,2026-12-19
+5868175,8560.0,Real Sociedad,4-4-2,1210647.0,Beñat Turrientes,76.0,72.0,laliga,2026-12-19
+5868175,8560.0,Real Sociedad,4-4-2,536455.0,Gonçalo Guedes,78.0,80.0,laliga,2026-12-19
+5868175,8560.0,Real Sociedad,4-4-2,678234.0,Mikel Oyarzabal,104.0,90.0,laliga,2026-12-19
+5868175,8560.0,Real Sociedad,4-4-2,959597.0,Luka Sučić,106.0,90.0,laliga,2026-12-19
+5868178,8370.0,Rayo Vallecano,4-3-3,602845.0,Emil Audero,11.0,90.0,laliga,2026-12-20
+5868178,8370.0,Rayo Vallecano,4-3-3,970578.0,Andrei Rațiu,32.0,90.0,laliga,2026-12-20
+5868178,8370.0,Rayo Vallecano,4-3-3,939427.0,Mujaid Sadick,34.0,90.0,laliga,2026-12-20
+5868178,8370.0,Rayo Vallecano,4-3-3,872396.0,Pathé Ciss,36.0,90.0,laliga,2026-12-20
+5868178,8370.0,Rayo Vallecano,4-3-3,927646.0,Adrià Pedrosa,38.0,90.0,laliga,2026-12-20
+5868178,8370.0,Rayo Vallecano,4-3-3,638010.0,Isi Palazón,73.0,78.0,laliga,2026-12-20
+5868178,8370.0,Rayo Vallecano,4-3-3,956622.0,Óscar Valentín,75.0,90.0,laliga,2026-12-20
+5868178,8370.0,Rayo Vallecano,4-3-3,571615.0,Unai López,77.0,66.0,laliga,2026-12-20
+5868178,8370.0,Rayo Vallecano,4-3-3,797901.0,Jorge de Frutos,103.0,78.0,laliga,2026-12-20
+5868178,8370.0,Rayo Vallecano,4-3-3,980422.0,Sergio Camello,105.0,66.0,laliga,2026-12-20
+5868178,8370.0,Rayo Vallecano,4-3-3,474658.0,Álvaro García,107.0,90.0,laliga,2026-12-20
+5868178,9864.0,Málaga,4-4-2,616538.0,Alfonso Herrero,11.0,90.0,laliga,2026-12-20
+5868178,9864.0,Málaga,4-4-2,1408529.0,Diego Murillo,32.0,90.0,laliga,2026-12-20
+5868178,9864.0,Málaga,4-4-2,839232.0,Fernando Calero,34.0,46.0,laliga,2026-12-20
+5868178,9864.0,Málaga,4-4-2,1260010.0,Ángel Recio,36.0,90.0,laliga,2026-12-20
+5868178,9864.0,Málaga,4-4-2,2472759.0,Óscar González,38.0,90.0,laliga,2026-12-20
+5868178,9864.0,Málaga,4-4-2,1108863.0,David Larrubia,72.0,90.0,laliga,2026-12-20
+5868178,9864.0,Málaga,4-4-2,1434474.0,Rafa Rodríguez,74.0,66.0,laliga,2026-12-20
+5868178,9864.0,Málaga,4-4-2,923298.0,Pablo Martínez,76.0,90.0,laliga,2026-12-20
+5868178,9864.0,Málaga,4-4-2,951739.0,Joaquín Muñoz,78.0,66.0,laliga,2026-12-20
+5868178,9864.0,Málaga,4-4-2,1669622.0,Chupe,104.0,90.0,laliga,2026-12-20
+5868178,9864.0,Málaga,4-4-2,1403695.0,Adrián Niño,106.0,90.0,laliga,2026-12-20
+5868173,9910.0,Celta Vigo,3-4-3,681213.0,Ionuț Radu,11.0,90.0,laliga,2026-12-20
+5868173,9910.0,Celta Vigo,3-4-3,1435439.0,Javi Rodríguez,33.0,90.0,laliga,2026-12-20
+5868173,9910.0,Celta Vigo,3-4-3,497662.0,Carl Starfelt,35.0,46.0,laliga,2026-12-20
+5868173,9910.0,Celta Vigo,3-4-3,1578176.0,Yoel Lago,37.0,90.0,laliga,2026-12-20
+5868173,9910.0,Celta Vigo,3-4-3,1310440.0,Javi Rueda,72.0,68.0,laliga,2026-12-20
+5868173,9910.0,Celta Vigo,3-4-3,1825995.0,Hugo Burcio,74.0,46.0,laliga,2026-12-20
+5868173,9910.0,Celta Vigo,3-4-3,1109046.0,Ilaix Moriba,76.0,80.0,laliga,2026-12-20
+5868173,9910.0,Celta Vigo,3-4-3,1106742.0,Sergio Carreira,78.0,90.0,laliga,2026-12-20
+5868173,9910.0,Celta Vigo,3-4-3,1308414.0,Hugo Álvarez,103.0,58.0,laliga,2026-12-20
+5868173,9910.0,Celta Vigo,3-4-3,1322858.0,Pablo Durán,105.0,90.0,laliga,2026-12-20
+5868173,9910.0,Celta Vigo,3-4-3,1700562.0,Ángel Arcos,107.0,90.0,laliga,2026-12-20
+5868173,9906.0,Atlético Madrid,4-3-3,177126.0,Jan Oblak,11.0,90.0,laliga,2026-12-20
+5868173,9906.0,Atlético Madrid,4-3-3,602563.0,Marcos Llorente,32.0,90.0,laliga,2026-12-20
+5868173,9906.0,Atlético Madrid,4-3-3,789066.0,Cristian Romero,34.0,84.0,laliga,2026-12-20
+5868173,9906.0,Atlético Madrid,4-3-3,727897.0,Dávid Hancko,36.0,90.0,laliga,2026-12-20
+5868173,9906.0,Atlético Madrid,4-3-3,288406.0,Alejandro Grimaldo,38.0,90.0,laliga,2026-12-20
+5868173,9906.0,Atlético Madrid,4-3-3,1338192.0,Pablo Barrios,73.0,90.0,laliga,2026-12-20
+5868173,9906.0,Atlético Madrid,4-3-3,184533.0,Koke,75.0,90.0,laliga,2026-12-20
+5868173,9906.0,Atlético Madrid,4-3-3,1173678.0,Johnny Cardoso,77.0,90.0,laliga,2026-12-20
+5868173,9906.0,Atlético Madrid,4-3-3,1226147.0,Giuliano Simeone,103.0,90.0,laliga,2026-12-20
+5868173,9906.0,Atlético Madrid,4-3-3,940976.0,Kang-In Lee,105.0,69.0,laliga,2026-12-20
+5868173,9906.0,Atlético Madrid,4-3-3,1297989.0,Arnau Ortiz,107.0,69.0,laliga,2026-12-20
+5868171,9866.0,Deportivo Alavés,3-5-2,1136937.0,Adrián Rodríguez,11.0,90.0,laliga,2026-12-20
+5868171,9866.0,Deportivo Alavés,3-5-2,860314.0,Nahuel Tenaglia,33.0,90.0,laliga,2026-12-20
+5868171,9866.0,Deportivo Alavés,3-5-2,1056461.0,Ville Koski,35.0,90.0,laliga,2026-12-20
+5868171,9866.0,Deportivo Alavés,3-5-2,360918.0,Jonny Otto,37.0,80.0,laliga,2026-12-20
+5868171,9866.0,Deportivo Alavés,3-5-2,1563022.0,Ángel Pérez,71.0,90.0,laliga,2026-12-20
+5868171,9866.0,Deportivo Alavés,3-5-2,1238154.0,Pablo Ibáñez,73.0,80.0,laliga,2026-12-20
+5868171,9866.0,Deportivo Alavés,3-5-2,845998.0,Antonio Blanco,75.0,90.0,laliga,2026-12-20
+5868171,9866.0,Deportivo Alavés,3-5-2,282281.0,Denis Suárez,77.0,69.0,laliga,2026-12-20
+5868171,9866.0,Deportivo Alavés,3-5-2,1200941.0,Abderrahman Rebbach,79.0,90.0,laliga,2026-12-20
+5868171,9866.0,Deportivo Alavés,3-5-2,640123.0,Toni Martínez,104.0,68.0,laliga,2026-12-20
+5868171,9866.0,Deportivo Alavés,3-5-2,561164.0,Lucas Boyé,106.0,83.0,laliga,2026-12-20
+5868171,10268.0,Elche,4-3-3,592412.0,Matías Dituro,11.0,90.0,laliga,2026-12-20
+5868171,10268.0,Elche,4-3-3,1583872.0,Buba Sangaré,32.0,90.0,laliga,2026-12-20
+5868171,10268.0,Elche,4-3-3,1192393.0,Víctor Chust,34.0,90.0,laliga,2026-12-20
+5868171,10268.0,Elche,4-3-3,291635.0,Pedro Bigas,36.0,41.0,laliga,2026-12-20
+5868171,10268.0,Elche,4-3-3,1337914.0,Roy Revivo,38.0,90.0,laliga,2026-12-20
+5868171,10268.0,Elche,4-3-3,1732412.0,Javi Morcillo,73.0,65.0,laliga,2026-12-20
+5868171,10268.0,Elche,4-3-3,1392232.0,Marc Aguado,75.0,90.0,laliga,2026-12-20
+5868171,10268.0,Elche,4-3-3,1226189.0,Martim Neto,77.0,79.0,laliga,2026-12-20
+5868171,10268.0,Elche,4-3-3,801213.0,Tete Morente,103.0,79.0,laliga,2026-12-20
+5868171,10268.0,Elche,4-3-3,1127224.0,Fer Niño,105.0,65.0,laliga,2026-12-20
+5868171,10268.0,Elche,4-3-3,1102708.0,Germán Valera,107.0,90.0,laliga,2026-12-20
+5868176,8305.0,Getafe,4-4-2,581919.0,David Soria,11.0,90.0,laliga,2026-12-20
+5868176,8305.0,Getafe,4-4-2,282674.0,Daniel Carvajal,32.0,66.0,laliga,2026-12-20
+5868176,8305.0,Getafe,4-4-2,421365.0,Djené,34.0,90.0,laliga,2026-12-20
+5868176,8305.0,Getafe,4-4-2,1118199.0,Zaid Abner Romero,36.0,90.0,laliga,2026-12-20
+5868176,8305.0,Getafe,4-4-2,474673.0,Johan Mojica,38.0,90.0,laliga,2026-12-20
+5868176,8305.0,Getafe,4-4-2,1430406.0,Andrés García,72.0,90.0,laliga,2026-12-20
+5868176,8305.0,Getafe,4-4-2,1414777.0,Sebastián Boselli,74.0,90.0,laliga,2026-12-20
+5868176,8305.0,Getafe,4-4-2,178753.0,Nemanja Gudelj,76.0,90.0,laliga,2026-12-20
+5868176,8305.0,Getafe,4-4-2,1321605.0,Mario Martín,78.0,78.0,laliga,2026-12-20
+5868176,8305.0,Getafe,4-4-2,1197039.0,Martín Satriano,104.0,90.0,laliga,2026-12-20
+5868176,8305.0,Getafe,4-4-2,1203946.0,Iván Azón,106.0,66.0,laliga,2026-12-20
+5868176,8581.0,Levante,4-1-4-1,185644.0,Mathew Ryan,11.0,90.0,laliga,2026-12-20
+5868176,8581.0,Levante,4-1-4-1,1800611.0,Nacho Pérez,32.0,90.0,laliga,2026-12-20
+5868176,8581.0,Levante,4-1-4-1,210683.0,Aïssa Mandi,34.0,90.0,laliga,2026-12-20
+5868176,8581.0,Levante,4-1-4-1,952528.0,Adrián De La Fuente,36.0,90.0,laliga,2026-12-20
+5868176,8581.0,Levante,4-1-4-1,2141146.0,Marc Santos,38.0,90.0,laliga,2026-12-20
+5868176,8581.0,Levante,4-1-4-1,1131957.0,Jon Olasagasti,65.0,90.0,laliga,2026-12-20
+5868176,8581.0,Levante,4-1-4-1,1286471.0,Roger Brugué,82.0,90.0,laliga,2026-12-20
+5868176,8581.0,Levante,4-1-4-1,1254218.0,Hugo Sotelo,84.0,75.0,laliga,2026-12-20
+5868176,8581.0,Levante,4-1-4-1,1332540.0,Enzo Bardeli,86.0,75.0,laliga,2026-12-20
+5868176,8581.0,Levante,4-1-4-1,1209441.0,Iván Romero,88.0,90.0,laliga,2026-12-20
+5868176,8581.0,Levante,4-1-4-1,1302821.0,Petar Ratkov,115.0,62.0,laliga,2026-12-20
+5868174,9783.0,Deportivo A Coruña,4-4-2,1187702.0,Leo Román,11.0,90.0,laliga,2026-12-20
+5868174,9783.0,Deportivo A Coruña,4-4-2,1256478.0,Adrià Altimira,32.0,90.0,laliga,2026-12-20
+5868174,9783.0,Deportivo A Coruña,4-4-2,1332025.0,Lucas Noubi,34.0,90.0,laliga,2026-12-20
+5868174,9783.0,Deportivo A Coruña,4-4-2,800891.0,Miguel Loureiro,36.0,90.0,laliga,2026-12-20
+5868174,9783.0,Deportivo A Coruña,4-4-2,1077977.0,Giacomo Quagliata,38.0,90.0,laliga,2026-12-20
+5868174,9783.0,Deportivo A Coruña,4-4-2,1368655.0,David Mella,72.0,63.0,laliga,2026-12-20
+5868174,9783.0,Deportivo A Coruña,4-4-2,1050828.0,Mario Soriano,74.0,70.0,laliga,2026-12-20
+5868174,9783.0,Deportivo A Coruña,4-4-2,1425989.0,Lorenzo Amatucci,76.0,70.0,laliga,2026-12-20
+5868174,9783.0,Deportivo A Coruña,4-4-2,988178.0,Diego Villares,78.0,76.0,laliga,2026-12-20
+5868174,9783.0,Deportivo A Coruña,4-4-2,150565.0,Pierre-Emerick Aubameyang,104.0,76.0,laliga,2026-12-20
+5868174,9783.0,Deportivo A Coruña,4-4-2,1690831.0,Bil Nsongo,106.0,90.0,laliga,2026-12-20
+5868174,8633.0,Real Madrid,4-2-3-1,170323.0,Thibaut Courtois,11.0,90.0,laliga,2026-12-20
+5868174,8633.0,Real Madrid,4-2-3-1,743533.0,Federico Valverde,32.0,90.0,laliga,2026-12-20
+5868174,8633.0,Real Madrid,4-2-3-1,820140.0,Ibrahima Konaté,34.0,90.0,laliga,2026-12-20
+5868174,8633.0,Real Madrid,4-2-3-1,276738.0,Antonio Rüdiger,36.0,90.0,laliga,2026-12-20
+5868174,8633.0,Real Madrid,4-2-3-1,873289.0,Marc Cucurella,38.0,90.0,laliga,2026-12-20
+5868174,8633.0,Real Madrid,4-2-3-1,1015185.0,Eduardo Camavinga,64.0,46.0,laliga,2026-12-20
+5868174,8633.0,Real Madrid,4-2-3-1,914458.0,Aurélien Tchouaméni,66.0,90.0,laliga,2026-12-20
+5868174,8633.0,Real Madrid,4-2-3-1,1253890.0,Arda Güler,83.0,81.0,laliga,2026-12-20
+5868174,8633.0,Real Madrid,4-2-3-1,1077894.0,Jude Bellingham,85.0,88.0,laliga,2026-12-20
+5868174,8633.0,Real Madrid,4-2-3-1,1735453.0,Yan Diomande,87.0,89.0,laliga,2026-12-20
+5868174,8633.0,Real Madrid,4-2-3-1,701154.0,Kylian Mbappé,115.0,88.0,laliga,2026-12-20
+5868172,8315.0,Athletic Club,4-2-3-1,660625.0,Unai Simón,11.0,90.0,laliga,2026-12-21
+5868172,8315.0,Athletic Club,4-2-3-1,1427819.0,Hugo Rincón,32.0,57.0,laliga,2026-12-21
+5868172,8315.0,Athletic Club,4-2-3-1,940743.0,Daniel Vivian,34.0,90.0,laliga,2026-12-21
+5868172,8315.0,Athletic Club,4-2-3-1,411617.0,Aymeric Laporte,36.0,90.0,laliga,2026-12-21
+5868172,8315.0,Athletic Club,4-2-3-1,80295.0,Yuri Berchiche,38.0,90.0,laliga,2026-12-21
+5868172,8315.0,Athletic Club,4-2-3-1,282462.0,Iñigo Ruiz de Galarreta,64.0,27.0,laliga,2026-12-21
+5868172,8315.0,Athletic Club,4-2-3-1,1425173.0,Beñat Gerenabarrena,66.0,56.0,laliga,2026-12-21
+5868172,8315.0,Athletic Club,4-2-3-1,1011117.0,Robert Navarro,83.0,80.0,laliga,2026-12-21
+5868172,8315.0,Athletic Club,4-2-3-1,950545.0,Oihan Sancet,85.0,90.0,laliga,2026-12-21
+5868172,8315.0,Athletic Club,4-2-3-1,1202110.0,Nico Williams,87.0,90.0,laliga,2026-12-21
+5868172,8315.0,Athletic Club,4-2-3-1,604105.0,Iñaki Williams,115.0,90.0,laliga,2026-12-21
+5868172,8603.0,Real Betis,4-2-3-1,999171.0,Álvaro Vallés,11.0,90.0,laliga,2026-12-21
+5868172,8603.0,Real Betis,4-2-3-1,427438.0,Héctor Bellerín,32.0,61.0,laliga,2026-12-21
+5868172,8603.0,Real Betis,4-2-3-1,195305.0,Marc Bartra,34.0,90.0,laliga,2026-12-21
+5868172,8603.0,Real Betis,4-2-3-1,1188375.0,Natan,36.0,90.0,laliga,2026-12-21
+5868172,8603.0,Real Betis,4-2-3-1,743192.0,Júnior Firpo,38.0,82.0,laliga,2026-12-21
+5868172,8603.0,Real Betis,4-2-3-1,1315711.0,Nelson Deossa,64.0,90.0,laliga,2026-12-21
+5868172,8603.0,Real Betis,4-2-3-1,640220.0,Marc Roca,66.0,90.0,laliga,2026-12-21
+5868172,8603.0,Real Betis,4-2-3-1,676533.0,Aitor Ruibal,83.0,90.0,laliga,2026-12-21
+5868172,8603.0,Real Betis,4-2-3-1,191315.0,Isco,85.0,61.0,laliga,2026-12-21
+5868172,8603.0,Real Betis,4-2-3-1,1209399.0,Abdessamad Ezzalzouli,87.0,72.0,laliga,2026-12-21
+5868172,8603.0,Real Betis,4-2-3-1,852071.0,Juan Hernández,115.0,72.0,laliga,2026-12-21
+5749794,9891.0,Frosinone,4-2-3-1,1289655.0,Lorenzo Palmisani,11.0,90.0,serie_a,2026-12-18
+5749794,9891.0,Frosinone,4-2-3-1,1235421.0,Anthony Oyono,32.0,90.0,serie_a,2026-12-18
+5749794,9891.0,Frosinone,4-2-3-1,1415326.0,Gabriele Calvani,34.0,90.0,serie_a,2026-12-18
+5749794,9891.0,Frosinone,4-2-3-1,1327513.0,Giorgio Cittadini,36.0,90.0,serie_a,2026-12-18
+5749794,9891.0,Frosinone,4-2-3-1,1396091.0,Gabriele Bracaglia,38.0,56.0,serie_a,2026-12-18
+5749794,9891.0,Frosinone,4-2-3-1,1189223.0,Patrizio Masini,64.0,90.0,serie_a,2026-12-18
+5749794,9891.0,Frosinone,4-2-3-1,746829.0,Giacomo Calò,66.0,67.0,serie_a,2026-12-18
+5749794,9891.0,Frosinone,4-2-3-1,1523327.0,Farès Ghedjemis,83.0,67.0,serie_a,2026-12-18
+5749794,9891.0,Frosinone,4-2-3-1,749488.0,Romano Schmid,85.0,90.0,serie_a,2026-12-18
+5749794,9891.0,Frosinone,4-2-3-1,1342748.0,Giorgi Kvernadze,87.0,55.0,serie_a,2026-12-18
+5749794,9891.0,Frosinone,4-2-3-1,1024946.0,Tomás Bobček,115.0,76.0,serie_a,2026-12-18
+5749794,8543.0,Lazio,4-3-3,915156.0,Christos Mandas,11.0,90.0,serie_a,2026-12-18
+5749794,8543.0,Lazio,4-3-3,1307957.0,Romano Floriani,32.0,48.0,serie_a,2026-12-18
+5749794,8543.0,Lazio,4-3-3,824635.0,Diogo Leite,34.0,90.0,serie_a,2026-12-18
+5749794,8543.0,Lazio,4-3-3,1333331.0,Oliver Provstgaard,36.0,90.0,serie_a,2026-12-18
+5749794,8543.0,Lazio,4-3-3,957118.0,Nuno Tavares,38.0,90.0,serie_a,2026-12-18
+5749794,8543.0,Lazio,4-3-3,1091907.0,Fisayo Dele-Bashiru,73.0,48.0,serie_a,2026-12-18
+5749794,8543.0,Lazio,4-3-3,1388071.0,Reda Belahyane,75.0,90.0,serie_a,2026-12-18
+5749794,8543.0,Lazio,4-3-3,1020963.0,Nicolò Rovella,77.0,90.0,serie_a,2026-12-18
+5749794,8543.0,Lazio,4-3-3,1016093.0,Gustav Isaksen,103.0,65.0,serie_a,2026-12-18
+5749794,8543.0,Lazio,4-3-3,1282285.0,Tijjani Noslin,105.0,76.0,serie_a,2026-12-18
+5749794,8543.0,Lazio,4-3-3,541555.0,Mattia Zaccagni,107.0,65.0,serie_a,2026-12-18
+5749796,9888.0,Lecce,5-3-2,362200.0,Wladimiro Falcone,11.0,90.0,serie_a,2026-12-18
+5749796,9888.0,Lecce,5-3-2,1306664.0,Danilo Veiga,33.0,90.0,serie_a,2026-12-18
+5749796,9888.0,Lecce,5-3-2,1206806.0,Kialonda Gaspar,35.0,90.0,serie_a,2026-12-18
+5749796,9888.0,Lecce,5-3-2,1185260.0,Jamil Siebert,37.0,90.0,serie_a,2026-12-18
+5749796,9888.0,Lecce,5-3-2,1429871.0,Ali Dembélé,51.0,46.0,serie_a,2026-12-18
+5749796,9888.0,Lecce,5-3-2,879065.0,Antonino Gallo,59.0,90.0,serie_a,2026-12-18
+5749796,9888.0,Lecce,5-3-2,664587.0,Lassana Coulibaly,73.0,66.0,serie_a,2026-12-18
+5749796,9888.0,Lecce,5-3-2,1332538.0,Oumar Ngom,75.0,90.0,serie_a,2026-12-18
+5749796,9888.0,Lecce,5-3-2,789243.0,Youssef Maleh,77.0,76.0,serie_a,2026-12-18
+5749796,9888.0,Lecce,5-3-2,883824.0,Willem Geubbels,104.0,90.0,serie_a,2026-12-18
+5749796,9888.0,Lecce,5-3-2,1311977.0,Amar Fatah,106.0,46.0,serie_a,2026-12-18
+5749796,8636.0,Inter,3-5-2,364822.0,Ivan Provedel,11.0,90.0,serie_a,2026-12-18
+5749796,8636.0,Inter,3-5-2,611223.0,Benjamin Pavard,33.0,90.0,serie_a,2026-12-18
+5749796,8636.0,Inter,3-5-2,521318.0,Manuel Akanji,35.0,90.0,serie_a,2026-12-18
+5749796,8636.0,Inter,3-5-2,889535.0,Yann Aurel Bisseck,37.0,75.0,serie_a,2026-12-18
+5749796,8636.0,Inter,3-5-2,894803.0,Djed Spence,71.0,85.0,serie_a,2026-12-18
+5749796,8636.0,Inter,3-5-2,541820.0,Nicolò Barella,73.0,90.0,serie_a,2026-12-18
+5749796,8636.0,Inter,3-5-2,1410437.0,Aleksandar Stanković,75.0,90.0,serie_a,2026-12-18
+5749796,8636.0,Inter,3-5-2,73167.0,Henrikh Mkhitaryan,77.0,61.0,serie_a,2026-12-18
+5749796,8636.0,Inter,3-5-2,605224.0,Federico Dimarco,79.0,90.0,serie_a,2026-12-18
+5749796,8636.0,Inter,3-5-2,1367618.0,Francesco Pio Esposito,104.0,76.0,serie_a,2026-12-18
+5749796,8636.0,Inter,3-5-2,690230.0,Lautaro Martínez,106.0,61.0,serie_a,2026-12-18
+5749797,7943.0,Sassuolo,4-3-3,760752.0,Arijanet Murić,11.0,90.0,serie_a,2026-12-19
+5749797,7943.0,Sassuolo,4-3-3,1082597.0,Ignace Van Der Brempt,32.0,90.0,serie_a,2026-12-19
+5749797,7943.0,Sassuolo,4-3-3,937412.0,Jay Idzes,34.0,90.0,serie_a,2026-12-19
+5749797,7943.0,Sassuolo,4-3-3,557799.0,Duje Ćaleta-Car,36.0,90.0,serie_a,2026-12-19
+5749797,7943.0,Sassuolo,4-3-3,1167529.0,Rafael Obrador,38.0,77.0,serie_a,2026-12-19
+5749797,7943.0,Sassuolo,4-3-3,1396375.0,Ibrahim Sulemana,73.0,90.0,serie_a,2026-12-19
+5749797,7943.0,Sassuolo,4-3-3,115067.0,Nemanja Matić,75.0,85.0,serie_a,2026-12-19
+5749797,7943.0,Sassuolo,4-3-3,921921.0,Kristian Thorstvedt,77.0,90.0,serie_a,2026-12-19
+5749797,7943.0,Sassuolo,4-3-3,364520.0,Domenico Berardi,103.0,61.0,serie_a,2026-12-19
+5749797,7943.0,Sassuolo,4-3-3,1030212.0,Sebastiano Esposito,105.0,84.0,serie_a,2026-12-19
+5749797,7943.0,Sassuolo,4-3-3,935769.0,Armand Laurienté,107.0,77.0,serie_a,2026-12-19
+5749797,10167.0,Parma,3-5-2,1519035.0,Giovanni Daffara,11.0,90.0,serie_a,2026-12-19
+5749797,10167.0,Parma,3-5-2,935380.0,Enrico Del Prato,33.0,90.0,serie_a,2026-12-19
+5749797,10167.0,Parma,3-5-2,1520184.0,Mariano Troilo,35.0,90.0,serie_a,2026-12-19
+5749797,10167.0,Parma,3-5-2,1053676.0,Abdoulaye Ndiaye,37.0,90.0,serie_a,2026-12-19
+5749797,10167.0,Parma,3-5-2,822589.0,Pontus Almqvist,71.0,31.0,serie_a,2026-12-19
+5749797,10167.0,Parma,3-5-2,951714.0,Adrián Bernabé,73.0,60.0,serie_a,2026-12-19
+5749797,10167.0,Parma,3-5-2,845994.0,Hans Nicolussi Caviglia,75.0,59.0,serie_a,2026-12-19
+5749797,10167.0,Parma,3-5-2,1239749.0,Mandela Keita,77.0,90.0,serie_a,2026-12-19
+5749797,10167.0,Parma,3-5-2,867789.0,Emanuele Valeri,79.0,90.0,serie_a,2026-12-19
+5749797,10167.0,Parma,3-5-2,1460253.0,Nesta Elphege,104.0,90.0,serie_a,2026-12-19
+5749797,10167.0,Parma,3-5-2,1843609.0,Simone Lontani,106.0,60.0,serie_a,2026-12-19
+5749790,8564.0,Milan,3-4-2-1,466439.0,Mike Maignan,11.0,90.0,serie_a,2026-12-19
+5749790,8564.0,Milan,3-4-2-1,1106074.0,Mario Gila,33.0,27.0,serie_a,2026-12-19
+5749790,8564.0,Milan,3-4-2-1,1200630.0,Koni De Winter,35.0,90.0,serie_a,2026-12-19
+5749790,8564.0,Milan,3-4-2-1,1048023.0,Strahinja Pavlović,37.0,85.0,serie_a,2026-12-19
+5749790,8564.0,Milan,3-4-2-1,1342754.0,Diego Moreira,62.0,90.0,serie_a,2026-12-19
+5749790,8564.0,Milan,3-4-2-1,1137272.0,Yunus Musah,64.0,90.0,serie_a,2026-12-19
+5749790,8564.0,Milan,3-4-2-1,31097.0,Luka Modrić,66.0,90.0,serie_a,2026-12-19
+5749790,8564.0,Milan,3-4-2-1,1385856.0,Davide Bartesaghi,68.0,66.0,serie_a,2026-12-19
+5749790,8564.0,Milan,3-4-2-1,688295.0,Christian Pulisic,84.0,90.0,serie_a,2026-12-19
+5749790,8564.0,Milan,3-4-2-1,1445650.0,Alphadjo Cissè,86.0,85.0,serie_a,2026-12-19
+5749790,8564.0,Milan,3-4-2-1,940087.0,Gonçalo Ramos,105.0,85.0,serie_a,2026-12-19
+5749790,10171.0,Como,4-2-3-1,560939.0,Jean Butez,11.0,90.0,serie_a,2026-12-19
+5749790,10171.0,Como,4-2-3-1,793907.0,Trevoh Chalobah,32.0,90.0,serie_a,2026-12-19
+5749790,10171.0,Como,4-2-3-1,1413963.0,Jacobo Ramón,34.0,90.0,serie_a,2026-12-19
+5749790,10171.0,Como,4-2-3-1,355356.0,Marc-Oliver Kempf,36.0,61.0,serie_a,2026-12-19
+5749790,10171.0,Como,4-2-3-1,1384881.0,Álex Valle,38.0,87.0,serie_a,2026-12-19
+5749790,10171.0,Como,4-2-3-1,1336582.0,Máximo Perrone,64.0,86.0,serie_a,2026-12-19
+5749790,10171.0,Como,4-2-3-1,1076647.0,Lucas Da Cunha,66.0,90.0,serie_a,2026-12-19
+5749790,10171.0,Como,4-2-3-1,1434889.0,Assane Diao,83.0,78.0,serie_a,2026-12-19
+5749790,10171.0,Como,4-2-3-1,1347574.0,Nico Paz,85.0,90.0,serie_a,2026-12-19
+5749790,10171.0,Como,4-2-3-1,846000.0,Maxence Caqueret,87.0,60.0,serie_a,2026-12-19
+5749790,10171.0,Como,4-2-3-1,873270.0,Anastasios Douvikas,115.0,90.0,serie_a,2026-12-19
+5749791,8686.0,Roma,3-4-2-1,768474.0,Mile Svilar,11.0,90.0,serie_a,2026-12-19
+5749791,8686.0,Roma,3-4-2-1,958464.0,Leonardo Balerdi,33.0,90.0,serie_a,2026-12-19
+5749791,8686.0,Roma,3-4-2-1,787242.0,Evan N'Dicka,35.0,90.0,serie_a,2026-12-19
+5749791,8686.0,Roma,3-4-2-1,671203.0,Mario Hermoso,37.0,90.0,serie_a,2026-12-19
+5749791,8686.0,Roma,3-4-2-1,1800491.0,Emanuele Lulli,62.0,67.0,serie_a,2026-12-19
+5749791,8686.0,Roma,3-4-2-1,299799.0,Bryan Cristante,64.0,90.0,serie_a,2026-12-19
+5749791,8686.0,Roma,3-4-2-1,198559.0,Marten de Roon,66.0,46.0,serie_a,2026-12-19
+5749791,8686.0,Roma,3-4-2-1,1180321.0,Devyne Rensch,68.0,46.0,serie_a,2026-12-19
+5749791,8686.0,Roma,3-4-2-1,325916.0,Paulo Dybala,84.0,76.0,serie_a,2026-12-19
+5749791,8686.0,Roma,3-4-2-1,1280082.0,Matías Soulé,86.0,90.0,serie_a,2026-12-19
+5749791,8686.0,Roma,3-4-2-1,660301.0,Donyell Malen,105.0,80.0,serie_a,2026-12-19
+5749791,9885.0,Juventus,3-4-2-1,538501.0,Guglielmo Vicario,11.0,90.0,serie_a,2026-12-19
+5749791,9885.0,Juventus,3-4-2-1,1131217.0,Pierre Kalulu,33.0,90.0,serie_a,2026-12-19
+5749791,9885.0,Juventus,3-4-2-1,857269.0,Gleison Bremer,35.0,90.0,serie_a,2026-12-19
+5749791,9885.0,Juventus,3-4-2-1,860913.0,Jhon Lucumí,37.0,88.0,serie_a,2026-12-19
+5749791,9885.0,Juventus,3-4-2-1,867225.0,Zeki Çelik,62.0,90.0,serie_a,2026-12-19
+5749791,9885.0,Juventus,3-4-2-1,848266.0,Weston McKennie,64.0,80.0,serie_a,2026-12-19
+5749791,9885.0,Juventus,3-4-2-1,866516.0,Teun Koopmeiners,66.0,90.0,serie_a,2026-12-19
+5749791,9885.0,Juventus,3-4-2-1,1078846.0,Andrea Cambiaso,68.0,80.0,serie_a,2026-12-19
+5749791,9885.0,Juventus,3-4-2-1,841672.0,Nicolás González,84.0,66.0,serie_a,2026-12-19
+5749791,9885.0,Juventus,3-4-2-1,823825.0,Randal Kolo Muani,86.0,88.0,serie_a,2026-12-19
+5749791,9885.0,Juventus,3-4-2-1,1106563.0,Nick Woltemade,105.0,90.0,serie_a,2026-12-19
+5749793,8535.0,Fiorentina,4-3-3,182917.0,David de Gea,11.0,90.0,serie_a,2026-12-20
+5749793,8535.0,Fiorentina,4-3-3,750734.0,Dodô,32.0,90.0,serie_a,2026-12-20
+5749793,8535.0,Fiorentina,4-3-3,1203661.0,Radu Drăgușin,34.0,90.0,serie_a,2026-12-20
+5749793,8535.0,Fiorentina,4-3-3,1501917.0,Viery,36.0,90.0,serie_a,2026-12-20
+5749793,8535.0,Fiorentina,4-3-3,1526689.0,Álex Jiménez,38.0,73.0,serie_a,2026-12-20
+5749793,8535.0,Fiorentina,4-3-3,950596.0,Marco Brescianini,73.0,90.0,serie_a,2026-12-20
+5749793,8535.0,Fiorentina,4-3-3,1666494.0,Christ Inao Oulaï,75.0,90.0,serie_a,2026-12-20
+5749793,8535.0,Fiorentina,4-3-3,1428426.0,Arthur Atta,77.0,90.0,serie_a,2026-12-20
+5749793,8535.0,Fiorentina,4-3-3,1107286.0,Wilfried Gnonto,103.0,60.0,serie_a,2026-12-20
+5749793,8535.0,Fiorentina,4-3-3,1224237.0,Mateo Pellegrino,105.0,60.0,serie_a,2026-12-20
+5749793,8535.0,Fiorentina,4-3-3,875133.0,Pote,107.0,14.0,serie_a,2026-12-20
+5749793,9857.0,Bologna,3-4-3,178732.0,Łukasz Skorupski,11.0,90.0,serie_a,2026-12-20
+5749793,9857.0,Bologna,3-4-3,46820.0,Matteo Darmian,33.0,62.0,serie_a,2026-12-20
+5749793,9857.0,Bologna,3-4-3,814398.0,Nicolò Casale,35.0,90.0,serie_a,2026-12-20
+5749793,9857.0,Bologna,3-4-3,1173250.0,Arthur Theate,37.0,90.0,serie_a,2026-12-20
+5749793,9857.0,Bologna,3-4-3,1080669.0,Nadir Zortea,72.0,46.0,serie_a,2026-12-20
+5749793,9857.0,Bologna,3-4-3,1283469.0,Oussama El Azzouzi,74.0,46.0,serie_a,2026-12-20
+5749793,9857.0,Bologna,3-4-3,641595.0,Nikola Moro,76.0,81.0,serie_a,2026-12-20
+5749793,9857.0,Bologna,3-4-3,873956.0,Juan Miranda,78.0,90.0,serie_a,2026-12-20
+5749793,9857.0,Bologna,3-4-3,1402900.0,Samuel Mbangula,103.0,88.0,serie_a,2026-12-20
+5749793,9857.0,Bologna,3-4-3,689680.0,Jens Odgaard,105.0,90.0,serie_a,2026-12-20
+5749793,9857.0,Bologna,3-4-3,1044029.0,Nicolò Cambiaghi,107.0,90.0,serie_a,2026-12-20
+5749798,9804.0,Torino,3-5-2,637656.0,Lucas Perri,11.0,90.0,serie_a,2026-12-20
+5749798,9804.0,Torino,3-5-2,941953.0,Saúl Coco,33.0,90.0,serie_a,2026-12-20
+5749798,9804.0,Torino,3-5-2,750880.0,Ardian Ismajli,35.0,51.0,serie_a,2026-12-20
+5749798,9804.0,Torino,3-5-2,1112684.0,Nathan Patterson,37.0,63.0,serie_a,2026-12-20
+5749798,9804.0,Torino,3-5-2,1110045.0,Gaetano Oristanio,71.0,63.0,serie_a,2026-12-20
+5749798,9804.0,Torino,3-5-2,1339372.0,Cesare Casadei,73.0,90.0,serie_a,2026-12-20
+5749798,9804.0,Torino,3-5-2,577911.0,Rolando Mandragora,75.0,90.0,serie_a,2026-12-20
+5749798,9804.0,Torino,3-5-2,1014980.0,Daniel Bragança,77.0,76.0,serie_a,2026-12-20
+5749798,9804.0,Torino,3-5-2,1421505.0,Gvidas Gineitis,79.0,90.0,serie_a,2026-12-20
+5749798,9804.0,Torino,3-5-2,599353.0,Ché Adams,104.0,77.0,serie_a,2026-12-20
+5749798,9804.0,Torino,3-5-2,469615.0,Giovanni Simeone,106.0,90.0,serie_a,2026-12-20
+5749798,8529.0,Cagliari,3-5-2,958422.0,Elia Caprile,11.0,90.0,serie_a,2026-12-20
+5749798,8529.0,Cagliari,3-5-2,957107.0,Zé Pedro,33.0,90.0,serie_a,2026-12-20
+5749798,8529.0,Cagliari,3-5-2,496042.0,Yerry Mina,35.0,43.0,serie_a,2026-12-20
+5749798,8529.0,Cagliari,3-5-2,1621219.0,Juan Rodríguez,37.0,90.0,serie_a,2026-12-20
+5749798,8529.0,Cagliari,3-5-2,924610.0,Yukinari Sugawara,71.0,46.0,serie_a,2026-12-20
+5749798,8529.0,Cagliari,3-5-2,936164.0,Michel Ndary Adopo,73.0,79.0,serie_a,2026-12-20
+5749798,8529.0,Cagliari,3-5-2,528453.0,Harry Winks,75.0,66.0,serie_a,2026-12-20
+5749798,8529.0,Cagliari,3-5-2,449283.0,Alessandro Deiola,77.0,90.0,serie_a,2026-12-20
+5749798,8529.0,Cagliari,3-5-2,1289961.0,Adam Obert,79.0,90.0,serie_a,2026-12-20
+5749798,8529.0,Cagliari,3-5-2,613334.0,M'Bala Nzola,104.0,79.0,serie_a,2026-12-20
+5749798,8529.0,Cagliari,3-5-2,1072054.0,Daniel Maldini,106.0,90.0,serie_a,2026-12-20
+5749799,7881.0,Venezia,3-4-2-1,1130600.0,Filip Stanković,11.0,90.0,serie_a,2026-12-20
+5749799,7881.0,Venezia,3-4-2-1,1298186.0,Redouane Halhal,33.0,90.0,serie_a,2026-12-20
+5749799,7881.0,Venezia,3-4-2-1,1605748.0,Matías Moreno,35.0,82.0,serie_a,2026-12-20
+5749799,7881.0,Venezia,3-4-2-1,197352.0,Juan Jesus,37.0,90.0,serie_a,2026-12-20
+5749799,7881.0,Venezia,3-4-2-1,1290968.0,Antoine Hainaut,62.0,75.0,serie_a,2026-12-20
+5749799,7881.0,Venezia,3-4-2-1,651435.0,Toma Bašić,64.0,90.0,serie_a,2026-12-20
+5749799,7881.0,Venezia,3-4-2-1,1592168.0,Matteo Dagasso,66.0,75.0,serie_a,2026-12-20
+5749799,7881.0,Venezia,3-4-2-1,414232.0,Ridgeciano Haps,68.0,90.0,serie_a,2026-12-20
+5749799,7881.0,Venezia,3-4-2-1,1665438.0,Toni Fernández,84.0,52.0,serie_a,2026-12-20
+5749799,7881.0,Venezia,3-4-2-1,924431.0,Gianluca Busio,86.0,82.0,serie_a,2026-12-20
+5749799,7881.0,Venezia,3-4-2-1,958640.0,Akor Adams,105.0,90.0,serie_a,2026-12-20
+5749799,6504.0,Monza,3-5-1-1,955947.0,Demba Thiam,11.0,90.0,serie_a,2026-12-20
+5749799,6504.0,Monza,3-5-1-1,1676901.0,Eddy Kouadio,33.0,90.0,serie_a,2026-12-20
+5749799,6504.0,Monza,3-5-1-1,1511063.0,Jan Ziólkowski,35.0,90.0,serie_a,2026-12-20
+5749799,6504.0,Monza,3-5-1-1,1123969.0,Andrea Carboni,37.0,85.0,serie_a,2026-12-20
+5749799,6504.0,Monza,3-5-1-1,731600.0,Idrissa Touré,71.0,90.0,serie_a,2026-12-20
+5749799,6504.0,Monza,3-5-1-1,1481909.0,Ebenezer Akinsanmiro,73.0,53.0,serie_a,2026-12-20
+5749799,6504.0,Monza,3-5-1-1,1415623.0,Leonardo Colombo,75.0,74.0,serie_a,2026-12-20
+5749799,6504.0,Monza,3-5-1-1,566654.0,Matteo Pessina,77.0,90.0,serie_a,2026-12-20
+5749799,6504.0,Monza,3-5-1-1,824655.0,Ricardo Mangas,79.0,90.0,serie_a,2026-12-20
+5749799,6504.0,Monza,3-5-1-1,1453338.0,Jay Robinson,95.0,74.0,serie_a,2026-12-20
+5749799,6504.0,Monza,3-5-1-1,1585676.0,Gustavo Varela,115.0,85.0,serie_a,2026-12-20
+5749795,10233.0,Genoa,3-4-2-1,721533.0,Justin Bijlow,11.0,90.0,serie_a,2026-12-20
+5749795,10233.0,Genoa,3-4-2-1,586474.0,Kingsley Ehizibue,33.0,90.0,serie_a,2026-12-20
+5749795,10233.0,Genoa,3-4-2-1,1436436.0,Alessandro Marcandalli,35.0,90.0,serie_a,2026-12-20
+5749795,10233.0,Genoa,3-4-2-1,914103.0,Johan Vásquez,37.0,90.0,serie_a,2026-12-20
+5749795,10233.0,Genoa,3-4-2-1,942193.0,Mikael Egill Ellertsson,62.0,73.0,serie_a,2026-12-20
+5749795,10233.0,Genoa,3-4-2-1,921543.0,Morten Frendrup,64.0,81.0,serie_a,2026-12-20
+5749795,10233.0,Genoa,3-4-2-1,707970.0,Djibril Sow,66.0,73.0,serie_a,2026-12-20
+5749795,10233.0,Genoa,3-4-2-1,1184458.0,Mario Mitaj,68.0,90.0,serie_a,2026-12-20
+5749795,10233.0,Genoa,3-4-2-1,1003368.0,Junior Messias,84.0,59.0,serie_a,2026-12-20
+5749795,10233.0,Genoa,3-4-2-1,875672.0,Hamed Traorè,86.0,81.0,serie_a,2026-12-20
+5749795,10233.0,Genoa,3-4-2-1,936603.0,Milutin Osmajić,105.0,90.0,serie_a,2026-12-20
+5749795,8600.0,Udinese,3-5-2,1091193.0,Maduka Okoye,11.0,90.0,serie_a,2026-12-20
+5749795,8600.0,Udinese,3-5-2,1645922.0,Matteo Palma,33.0,90.0,serie_a,2026-12-20
+5749795,8600.0,Udinese,3-5-2,149219.0,Christian Kabasele,35.0,90.0,serie_a,2026-12-20
+5749795,8600.0,Udinese,3-5-2,866708.0,Oumar Solet,37.0,90.0,serie_a,2026-12-20
+5749795,8600.0,Udinese,3-5-2,1269329.0,James Abankwah,71.0,90.0,serie_a,2026-12-20
+5749795,8600.0,Udinese,3-5-2,557346.0,Sandi Lovrić,73.0,61.0,serie_a,2026-12-20
+5749795,8600.0,Udinese,3-5-2,322003.0,Jesper Karlström,75.0,90.0,serie_a,2026-12-20
+5749795,8600.0,Udinese,3-5-2,934156.0,Jurgen Ekkelenkamp,77.0,90.0,serie_a,2026-12-20
+5749795,8600.0,Udinese,3-5-2,488415.0,Hassane Kamara,79.0,85.0,serie_a,2026-12-20
+5749795,8600.0,Udinese,3-5-2,818893.0,Nicolò Zaniolo,104.0,85.0,serie_a,2026-12-20
+5749795,8600.0,Udinese,3-5-2,644738.0,Vakoun Issouf Bayo,106.0,76.0,serie_a,2026-12-20
+5749792,8524.0,Atalanta,4-2-3-1,212630.0,Marco Sportiello,11.0,90.0,serie_a,2026-12-20
+5749792,8524.0,Atalanta,4-2-3-1,902651.0,Raoul Bellanova,32.0,90.0,serie_a,2026-12-20
+5749792,8524.0,Atalanta,4-2-3-1,1190029.0,Thomas Kristensen,34.0,90.0,serie_a,2026-12-20
+5749792,8524.0,Atalanta,4-2-3-1,1202358.0,Giorgio Scalvini,36.0,90.0,serie_a,2026-12-20
+5749792,8524.0,Atalanta,4-2-3-1,244811.0,Davide Zappacosta,38.0,90.0,serie_a,2026-12-20
+5749792,8524.0,Atalanta,4-2-3-1,579747.0,Franck Kessié,64.0,59.0,serie_a,2026-12-20
+5749792,8524.0,Atalanta,4-2-3-1,446266.0,Mario Pašalić,66.0,90.0,serie_a,2026-12-20
+5749792,8524.0,Atalanta,4-2-3-1,741049.0,Eljif Elmas,83.0,59.0,serie_a,2026-12-20
+5749792,8524.0,Atalanta,4-2-3-1,1095432.0,Charles De Ketelaere,85.0,79.0,serie_a,2026-12-20
+5749792,8524.0,Atalanta,4-2-3-1,1053714.0,Nicola Zalewski,87.0,72.0,serie_a,2026-12-20
+5749792,8524.0,Atalanta,4-2-3-1,833638.0,Nikola Krstović,115.0,79.0,serie_a,2026-12-20
+5749792,9875.0,Napoli,3-4-2-1,543021.0,Vanja Milinković-Savić,11.0,90.0,serie_a,2026-12-20
+5749792,9875.0,Napoli,3-4-2-1,1313884.0,Rafa Marín,33.0,90.0,serie_a,2026-12-20
+5749792,9875.0,Napoli,3-4-2-1,955376.0,Benoît Badiashile,35.0,90.0,serie_a,2026-12-20
+5749792,9875.0,Napoli,3-4-2-1,729093.0,Mathías Olivera,37.0,90.0,serie_a,2026-12-20
+5749792,9875.0,Napoli,3-4-2-1,414906.0,Giovanni Di Lorenzo,62.0,46.0,serie_a,2026-12-20
+5749792,9875.0,Napoli,3-4-2-1,942549.0,Billy Gilmour,64.0,67.0,serie_a,2026-12-20
+5749792,9875.0,Napoli,3-4-2-1,843099.0,Scott McTominay,66.0,90.0,serie_a,2026-12-20
+5749792,9875.0,Napoli,3-4-2-1,1403328.0,Costantino Favasuli,68.0,90.0,serie_a,2026-12-20
+5749792,9875.0,Napoli,3-4-2-1,415539.0,Matteo Politano,84.0,67.0,serie_a,2026-12-20
+5749792,9875.0,Napoli,3-4-2-1,837341.0,Noa Lang,86.0,72.0,serie_a,2026-12-20
+5749792,9875.0,Napoli,3-4-2-1,1199272.0,Rasmus Højlund,105.0,87.0,serie_a,2026-12-20
+5881262,9823.0,Bayern München,4-2-3-1,1285872.0,Jonas Urbig,11.0,90.0,bundesliga,2026-12-18
+5881262,9823.0,Bayern München,4-2-3-1,950824.0,Josip Stanišić,32.0,90.0,bundesliga,2026-12-18
+5881262,9823.0,Bayern München,4-2-3-1,658554.0,Dayot Upamecano,34.0,90.0,bundesliga,2026-12-18
+5881262,9823.0,Bayern München,4-2-3-1,828159.0,Kim Min-Jae,36.0,90.0,bundesliga,2026-12-18
+5881262,9823.0,Bayern München,4-2-3-1,751202.0,Alphonso Davies,38.0,85.0,bundesliga,2026-12-18
+5881262,9823.0,Bayern München,4-2-3-1,1286183.0,Tom Bischof,64.0,90.0,bundesliga,2026-12-18
+5881262,9823.0,Bayern München,4-2-3-1,1395447.0,Nathaniel Brown,66.0,90.0,bundesliga,2026-12-18
+5881262,9823.0,Bayern München,4-2-3-1,1029063.0,Michael Olise,83.0,90.0,bundesliga,2026-12-18
+5881262,9823.0,Bayern München,4-2-3-1,1737700.0,Lennart Karl,85.0,81.0,bundesliga,2026-12-18
+5881262,9823.0,Bayern München,4-2-3-1,860914.0,Luis Díaz,87.0,90.0,bundesliga,2026-12-18
+5881262,9823.0,Bayern München,4-2-3-1,385437.0,Serge Gnabry,115.0,75.0,bundesliga,2026-12-18
+5881262,8697.0,Werder Bremen,3-5-1-1,982692.0,Karl Hein,11.0,90.0,bundesliga,2026-12-18
+5881262,8697.0,Werder Bremen,3-5-1-1,1283403.0,Oskar Wójcik,33.0,90.0,bundesliga,2026-12-18
+5881262,8697.0,Werder Bremen,3-5-1-1,765998.0,Amos Pieper,35.0,90.0,bundesliga,2026-12-18
+5881262,8697.0,Werder Bremen,3-5-1-1,1714103.0,Mick Schmetgens,37.0,90.0,bundesliga,2026-12-18
+5881262,8697.0,Werder Bremen,3-5-1-1,1353457.0,Arthur,71.0,86.0,bundesliga,2026-12-18
+5881262,8697.0,Werder Bremen,3-5-1-1,869326.0,Ludovit Reis,73.0,90.0,bundesliga,2026-12-18
+5881262,8697.0,Werder Bremen,3-5-1-1,919742.0,Senne Lynen,75.0,90.0,bundesliga,2026-12-18
+5881262,8697.0,Werder Bremen,3-5-1-1,1146376.0,Eren Dinkçi,77.0,86.0,bundesliga,2026-12-18
+5881262,8697.0,Werder Bremen,3-5-1-1,1024292.0,Marco Grüll,79.0,90.0,bundesliga,2026-12-18
+5881262,8697.0,Werder Bremen,3-5-1-1,1137364.0,Justin Njinmah,95.0,68.0,bundesliga,2026-12-18
+5881262,8697.0,Werder Bremen,3-5-1-1,276791.0,Niclas Füllkrug,115.0,90.0,bundesliga,2026-12-18
+5881260,8406.0,Augsburg,3-4-2-1,926445.0,Finn Dahmen,11.0,90.0,bundesliga,2026-12-19
+5881260,8406.0,Augsburg,3-4-2-1,1539619.0,Juma Bah,33.0,90.0,bundesliga,2026-12-19
+5881260,8406.0,Augsburg,3-4-2-1,844431.0,Yannik Keitel,35.0,86.0,bundesliga,2026-12-19
+5881260,8406.0,Augsburg,3-4-2-1,1300329.0,Calvin Brackelmann,37.0,90.0,bundesliga,2026-12-19
+5881260,8406.0,Augsburg,3-4-2-1,556029.0,Marius Wolf,62.0,78.0,bundesliga,2026-12-19
+5881260,8406.0,Augsburg,3-4-2-1,978680.0,Han-Noah Massengo,64.0,61.0,bundesliga,2026-12-19
+5881260,8406.0,Augsburg,3-4-2-1,1161211.0,Fabian Rieder,66.0,90.0,bundesliga,2026-12-19
+5881260,8406.0,Augsburg,3-4-2-1,1678681.0,Hennes Behrens,68.0,90.0,bundesliga,2026-12-19
+5881260,8406.0,Augsburg,3-4-2-1,1310103.0,Anton Kade,84.0,90.0,bundesliga,2026-12-19
+5881260,8406.0,Augsburg,3-4-2-1,689065.0,Alexis Claude-Maurice,86.0,78.0,bundesliga,2026-12-19
+5881260,8406.0,Augsburg,3-4-2-1,198316.0,Michael Gregoritsch,105.0,86.0,bundesliga,2026-12-19
+5881260,8460.0,Paderborn,3-4-2-1,1257826.0,Nahuel Noll,11.0,90.0,bundesliga,2026-12-19
+5881260,8460.0,Paderborn,3-4-2-1,767790.0,Felix Götze,33.0,90.0,bundesliga,2026-12-19
+5881260,8460.0,Paderborn,3-4-2-1,1415373.0,Tjark Scheller,35.0,90.0,bundesliga,2026-12-19
+5881260,8460.0,Paderborn,3-4-2-1,1520593.0,Jonah Sticker,37.0,78.0,bundesliga,2026-12-19
+5881260,8460.0,Paderborn,3-4-2-1,1520469.0,Jano ter Horst,62.0,90.0,bundesliga,2026-12-19
+5881260,8460.0,Paderborn,3-4-2-1,1362492.0,Santiago Castañeda,64.0,90.0,bundesliga,2026-12-19
+5881260,8460.0,Paderborn,3-4-2-1,658444.0,Tom Baack,66.0,78.0,bundesliga,2026-12-19
+5881260,8460.0,Paderborn,3-4-2-1,784225.0,Raphael Obermair,68.0,90.0,bundesliga,2026-12-19
+5881260,8460.0,Paderborn,3-4-2-1,1321553.0,Stefano Marino,84.0,62.0,bundesliga,2026-12-19
+5881260,8460.0,Paderborn,3-4-2-1,1580112.0,Deniz Zeitler,86.0,62.0,bundesliga,2026-12-19
+5881260,8460.0,Paderborn,3-4-2-1,706500.0,Steffen Tigges,105.0,40.0,bundesliga,2026-12-19
+5881261,8178.0,Bayer Leverkusen,4-2-3-1,330643.0,Mark Flekken,11.0,90.0,bundesliga,2026-12-19
+5881261,8178.0,Bayer Leverkusen,4-2-3-1,1107620.0,Jarell Quansah,32.0,90.0,bundesliga,2026-12-19
+5881261,8178.0,Bayer Leverkusen,4-2-3-1,789914.0,Edmond Tapsoba,34.0,90.0,bundesliga,2026-12-19
+5881261,8178.0,Bayer Leverkusen,4-2-3-1,812652.0,Facundo Medina,36.0,90.0,bundesliga,2026-12-19
+5881261,8178.0,Bayer Leverkusen,4-2-3-1,942379.0,Miguel Gutiérrez,38.0,89.0,bundesliga,2026-12-19
+5881261,8178.0,Bayer Leverkusen,4-2-3-1,1199959.0,Equi Fernández,64.0,90.0,bundesliga,2026-12-19
+5881261,8178.0,Bayer Leverkusen,4-2-3-1,642551.0,Aleix García,66.0,90.0,bundesliga,2026-12-19
+5881261,8178.0,Bayer Leverkusen,4-2-3-1,923498.0,Moussa Diaby,83.0,71.0,bundesliga,2026-12-19
+5881261,8178.0,Bayer Leverkusen,4-2-3-1,1457626.0,Ibrahim Maza,85.0,90.0,bundesliga,2026-12-19
+5881261,8178.0,Bayer Leverkusen,4-2-3-1,1367047.0,Afonso Moreira,87.0,89.0,bundesliga,2026-12-19
+5881261,8178.0,Bayer Leverkusen,4-2-3-1,540097.0,Patrik Schick,115.0,84.0,bundesliga,2026-12-19
+5881261,9810.0,Eintracht Frankfurt,4-2-3-1,1418816.0,Kauã,11.0,90.0,bundesliga,2026-12-19
+5881261,9810.0,Eintracht Frankfurt,4-2-3-1,1175708.0,Ansgar Knauff,32.0,90.0,bundesliga,2026-12-19
+5881261,9810.0,Eintracht Frankfurt,4-2-3-1,1671553.0,Jeremiaha Maluze,34.0,90.0,bundesliga,2026-12-19
+5881261,9810.0,Eintracht Frankfurt,4-2-3-1,1073941.0,Lilian Brassier,36.0,90.0,bundesliga,2026-12-19
+5881261,9810.0,Eintracht Frankfurt,4-2-3-1,1421821.0,Elias Baum,38.0,90.0,bundesliga,2026-12-19
+5881261,9810.0,Eintracht Frankfurt,4-2-3-1,1126768.0,Raphael Onyedika,64.0,90.0,bundesliga,2026-12-19
+5881261,9810.0,Eintracht Frankfurt,4-2-3-1,1596359.0,Noël Aséko,66.0,84.0,bundesliga,2026-12-19
+5881261,9810.0,Eintracht Frankfurt,4-2-3-1,629805.0,Ritsu Doan,83.0,71.0,bundesliga,2026-12-19
+5881261,9810.0,Eintracht Frankfurt,4-2-3-1,1367924.0,Can Uzun,85.0,90.0,bundesliga,2026-12-19
+5881261,9810.0,Eintracht Frankfurt,4-2-3-1,1345875.0,Farès Chaïbi,87.0,74.0,bundesliga,2026-12-19
+5881261,9810.0,Eintracht Frankfurt,4-2-3-1,947901.0,Jonathan Burkardt,115.0,84.0,bundesliga,2026-12-19
+5881263,8232.0,Elversberg,4-2-3-1,1285926.0,Nicolas Kristof,11.0,90.0,bundesliga,2026-12-19
+5881263,8232.0,Elversberg,4-2-3-1,1097361.0,Luca Sirch,32.0,90.0,bundesliga,2026-12-19
+5881263,8232.0,Elversberg,4-2-3-1,1280560.0,Lukas Pinckert,34.0,90.0,bundesliga,2026-12-19
+5881263,8232.0,Elversberg,4-2-3-1,1077911.0,Maximilian Rohr,36.0,90.0,bundesliga,2026-12-19
+5881263,8232.0,Elversberg,4-2-3-1,1245692.0,Lasse Günther,38.0,74.0,bundesliga,2026-12-19
+5881263,8232.0,Elversberg,4-2-3-1,1366338.0,Felix Keidel,64.0,90.0,bundesliga,2026-12-19
+5881263,8232.0,Elversberg,4-2-3-1,962113.0,Łukasz Poręba,66.0,90.0,bundesliga,2026-12-19
+5881263,8232.0,Elversberg,4-2-3-1,1093782.0,Lukas Petkov,83.0,88.0,bundesliga,2026-12-19
+5881263,8232.0,Elversberg,4-2-3-1,1603681.0,Francis Onyeka,85.0,88.0,bundesliga,2026-12-19
+5881263,8232.0,Elversberg,4-2-3-1,940015.0,Tom Zimmerschied,87.0,64.0,bundesliga,2026-12-19
+5881263,8232.0,Elversberg,4-2-3-1,1138725.0,Noel Futkeu,115.0,64.0,bundesliga,2026-12-19
+5881263,9790.0,Hamburger SV,3-5-2,1145714.0,Sander Tangvik,11.0,90.0,bundesliga,2026-12-19
+5881263,9790.0,Hamburger SV,3-5-2,922892.0,Sebastiaan Bornauw,33.0,90.0,bundesliga,2026-12-19
+5881263,9790.0,Hamburger SV,3-5-2,1066260.0,Mario Vušković,35.0,88.0,bundesliga,2026-12-19
+5881263,9790.0,Hamburger SV,3-5-2,700074.0,Jordan Torunarigha,37.0,90.0,bundesliga,2026-12-19
+5881263,9790.0,Hamburger SV,3-5-2,1287871.0,Zakaria El Ouahdi,71.0,90.0,bundesliga,2026-12-19
+5881263,9790.0,Hamburger SV,3-5-2,1324082.0,Martin Adeline,73.0,65.0,bundesliga,2026-12-19
+5881263,9790.0,Hamburger SV,3-5-2,1018564.0,Nicolás Capaldo,75.0,90.0,bundesliga,2026-12-19
+5881263,9790.0,Hamburger SV,3-5-2,1644278.0,Alexander Røssing,77.0,65.0,bundesliga,2026-12-19
+5881263,9790.0,Hamburger SV,3-5-2,1049679.0,David Møller Wolfe,79.0,90.0,bundesliga,2026-12-19
+5881263,9790.0,Hamburger SV,3-5-2,644459.0,Patson Daka,104.0,65.0,bundesliga,2026-12-19
+5881263,9790.0,Hamburger SV,3-5-2,1133381.0,Albert Grønbæk,106.0,74.0,bundesliga,2026-12-19
+5881265,9905.0,Mainz 05,3-5-2,556505.0,Robin Zentner,11.0,90.0,bundesliga,2026-12-19
+5881265,9905.0,Mainz 05,3-5-2,240537.0,Danny da Costa,33.0,90.0,bundesliga,2026-12-19
+5881265,9905.0,Mainz 05,3-5-2,1362417.0,Fabio Gruber,35.0,90.0,bundesliga,2026-12-19
+5881265,9905.0,Mainz 05,3-5-2,557325.0,Stefan Posch,37.0,90.0,bundesliga,2026-12-19
+5881265,9905.0,Mainz 05,3-5-2,275034.0,Silvan Widmer,71.0,26.0,bundesliga,2026-12-19
+5881265,9905.0,Mainz 05,3-5-2,523749.0,Lee Jae-Sung,73.0,71.0,bundesliga,2026-12-19
+5881265,9905.0,Mainz 05,3-5-2,1199283.0,Eric Martel,75.0,90.0,bundesliga,2026-12-19
+5881265,9905.0,Mainz 05,3-5-2,614449.0,Nadiem Amiri,77.0,90.0,bundesliga,2026-12-19
+5881265,9905.0,Mainz 05,3-5-2,423812.0,Phillipp Mwene,79.0,90.0,bundesliga,2026-12-19
+5881265,9905.0,Mainz 05,3-5-2,686315.0,Phillip Tietz,104.0,90.0,bundesliga,2026-12-19
+5881265,9905.0,Mainz 05,3-5-2,495222.0,Sheraldo Becker,106.0,71.0,bundesliga,2026-12-19
+5881265,8722.0,1. FC Köln,4-2-2-2,41087.0,Ron-Robert Zieler,11.0,90.0,bundesliga,2026-12-19
+5881265,8722.0,1. FC Köln,4-2-2-2,936140.0,Sebastian Sebulonsen,32.0,90.0,bundesliga,2026-12-19
+5881265,8722.0,1. FC Köln,4-2-2-2,1463271.0,Jahmai Simpson-Pusey,34.0,90.0,bundesliga,2026-12-19
+5881265,8722.0,1. FC Köln,4-2-2-2,784175.0,Luka Lochoshvili,36.0,90.0,bundesliga,2026-12-19
+5881265,8722.0,1. FC Köln,4-2-2-2,622091.0,Borna Sosa,38.0,84.0,bundesliga,2026-12-19
+5881265,8722.0,1. FC Köln,4-2-2-2,992060.0,Tom Krauß,64.0,59.0,bundesliga,2026-12-19
+5881265,8722.0,1. FC Köln,4-2-2-2,1527363.0,Paul Okon-Engstler,66.0,90.0,bundesliga,2026-12-19
+5881265,8722.0,1. FC Köln,4-2-2-2,1000428.0,Ísak Jóhannesson,82.0,90.0,bundesliga,2026-12-19
+5881265,8722.0,1. FC Köln,4-2-2-2,1407250.0,Mikey Moore,88.0,78.0,bundesliga,2026-12-19
+5881265,8722.0,1. FC Köln,4-2-2-2,772193.0,Ragnar Ache,104.0,59.0,bundesliga,2026-12-19
+5881265,8722.0,1. FC Köln,4-2-2-2,1613676.0,Saïd El Mala,106.0,90.0,bundesliga,2026-12-19
+5881266,178475.0,RB Leipzig,4-3-3,972200.0,Maarten Vandevoordt,11.0,90.0,bundesliga,2026-12-19
+5881266,178475.0,RB Leipzig,4-3-3,681383.0,Benjamin Henrichs,32.0,90.0,bundesliga,2026-12-19
+5881266,178475.0,RB Leipzig,4-3-3,278856.0,Willi Orbán,34.0,90.0,bundesliga,2026-12-19
+5881266,178475.0,RB Leipzig,4-3-3,1253852.0,Castello Lukeba,36.0,85.0,bundesliga,2026-12-19
+5881266,178475.0,RB Leipzig,4-3-3,806669.0,David Raum,38.0,90.0,bundesliga,2026-12-19
+5881266,178475.0,RB Leipzig,4-3-3,1310001.0,Ezechiel Banzuzi,73.0,72.0,bundesliga,2026-12-19
+5881266,178475.0,RB Leipzig,4-3-3,747718.0,Christoph Baumgartner,75.0,90.0,bundesliga,2026-12-19
+5881266,178475.0,RB Leipzig,4-3-3,1274060.0,Neil El Aynaoui,77.0,90.0,bundesliga,2026-12-19
+5881266,178475.0,RB Leipzig,4-3-3,1430151.0,Brajan Gruda,103.0,90.0,bundesliga,2026-12-19
+5881266,178475.0,RB Leipzig,4-3-3,704523.0,Christopher Nkunku,105.0,85.0,bundesliga,2026-12-19
+5881266,178475.0,RB Leipzig,4-3-3,1248482.0,Antonio Nusa,107.0,84.0,bundesliga,2026-12-19
+5881266,9789.0,Borussia Dortmund,3-5-2,743381.0,Alexander Meyer,11.0,90.0,bundesliga,2026-12-19
+5881266,9789.0,Borussia Dortmund,3-5-2,1479742.0,Joane Gadou,33.0,90.0,bundesliga,2026-12-19
+5881266,9789.0,Borussia Dortmund,3-5-2,664970.0,Waldemar Anton,35.0,90.0,bundesliga,2026-12-19
+5881266,9789.0,Borussia Dortmund,3-5-2,1002058.0,Nico Schlotterbeck,37.0,90.0,bundesliga,2026-12-19
+5881266,9789.0,Borussia Dortmund,3-5-2,659272.0,Julian Ryerson,71.0,90.0,bundesliga,2026-12-19
+5881266,9789.0,Borussia Dortmund,3-5-2,1089685.0,Carney Chukwuemeka,73.0,75.0,bundesliga,2026-12-19
+5881266,9789.0,Borussia Dortmund,3-5-2,792429.0,Joey Veerman,75.0,90.0,bundesliga,2026-12-19
+5881266,9789.0,Borussia Dortmund,3-5-2,1287373.0,Jobe Bellingham,77.0,90.0,bundesliga,2026-12-19
+5881266,9789.0,Borussia Dortmund,3-5-2,1047667.0,Maximilian Beier,79.0,84.0,bundesliga,2026-12-19
+5881266,9789.0,Borussia Dortmund,3-5-2,448540.0,Serhou Guirassy,104.0,62.0,bundesliga,2026-12-19
+5881266,9789.0,Borussia Dortmund,3-5-2,1050158.0,Fábio Silva,106.0,84.0,bundesliga,2026-12-19
+5881264,8358.0,Freiburg,4-2-3-1,1352996.0,Mio Backhaus,11.0,90.0,bundesliga,2026-12-20
+5881264,8358.0,Freiburg,4-2-3-1,307209.0,Lukas Kübler,32.0,80.0,bundesliga,2026-12-20
+5881264,8358.0,Freiburg,4-2-3-1,303912.0,Matthias Ginter,34.0,90.0,bundesliga,2026-12-20
+5881264,8358.0,Freiburg,4-2-3-1,643724.0,Philipp Lienhart,36.0,90.0,bundesliga,2026-12-20
+5881264,8358.0,Freiburg,4-2-3-1,1281090.0,Philipp Treu,38.0,90.0,bundesliga,2026-12-20
+5881264,8358.0,Freiburg,4-2-3-1,602523.0,Maximilian Eggestein,64.0,90.0,bundesliga,2026-12-20
+5881264,8358.0,Freiburg,4-2-3-1,1269497.0,Yannik Engelhardt,66.0,90.0,bundesliga,2026-12-20
+5881264,8358.0,Freiburg,4-2-3-1,864157.0,Jan-Niklas Beste,83.0,65.0,bundesliga,2026-12-20
+5881264,8358.0,Freiburg,4-2-3-1,1134467.0,Yuito Suzuki,85.0,86.0,bundesliga,2026-12-20
+5881264,8358.0,Freiburg,4-2-3-1,400625.0,Vincenzo Grifo,87.0,86.0,bundesliga,2026-12-20
+5881264,8358.0,Freiburg,4-2-3-1,556524.0,Lucas Höler,115.0,65.0,bundesliga,2026-12-20
+5881264,10269.0,VfB Stuttgart,4-2-3-1,1478098.0,Dennis Seimen,11.0,90.0,bundesliga,2026-12-20
+5881264,10269.0,VfB Stuttgart,4-2-3-1,1192406.0,Lorenz Assignon,32.0,90.0,bundesliga,2026-12-20
+5881264,10269.0,VfB Stuttgart,4-2-3-1,1487877.0,Finn Jeltsch,34.0,90.0,bundesliga,2026-12-20
+5881264,10269.0,VfB Stuttgart,4-2-3-1,1270002.0,Luca Jaquez,36.0,70.0,bundesliga,2026-12-20
+5881264,10269.0,VfB Stuttgart,4-2-3-1,614384.0,Maximilian Mittelstädt,38.0,90.0,bundesliga,2026-12-20
+5881264,10269.0,VfB Stuttgart,4-2-3-1,684983.0,Atakan Karazor,64.0,90.0,bundesliga,2026-12-20
+5881264,10269.0,VfB Stuttgart,4-2-3-1,1071186.0,Angelo Stiller,66.0,90.0,bundesliga,2026-12-20
+5881264,10269.0,VfB Stuttgart,4-2-3-1,1164506.0,Tiago Tomás,83.0,70.0,bundesliga,2026-12-20
+5881264,10269.0,VfB Stuttgart,4-2-3-1,1340895.0,Bilal El Khannouss,85.0,90.0,bundesliga,2026-12-20
+5881264,10269.0,VfB Stuttgart,4-2-3-1,892679.0,Chris Führich,87.0,90.0,bundesliga,2026-12-20
+5881264,10269.0,VfB Stuttgart,4-2-3-1,840241.0,Ermedin Demirović,115.0,70.0,bundesliga,2026-12-20
+5881268,8149.0,Union Berlin,3-5-2,186557.0,Frederik Rønnow,11.0,90.0,bundesliga,2026-12-20
+5881268,8149.0,Union Berlin,3-5-2,1231677.0,Zeno Van Den Bosch,33.0,90.0,bundesliga,2026-12-20
+5881268,8149.0,Union Berlin,3-5-2,1199947.0,Leopold Querfeld,35.0,90.0,bundesliga,2026-12-20
+5881268,8149.0,Union Berlin,3-5-2,530858.0,Marvin Friedrich,37.0,46.0,bundesliga,2026-12-20
+5881268,8149.0,Union Berlin,3-5-2,166733.0,Christopher Trimmel,71.0,72.0,bundesliga,2026-12-20
+5881268,8149.0,Union Berlin,3-5-2,949673.0,Jeong Woo-Yeong,73.0,79.0,bundesliga,2026-12-20
+5881268,8149.0,Union Berlin,3-5-2,792756.0,Michel Aebischer,75.0,90.0,bundesliga,2026-12-20
+5881268,8149.0,Union Berlin,3-5-2,1403332.0,Aljoscha Kemlein,77.0,46.0,bundesliga,2026-12-20
+5881268,8149.0,Union Berlin,3-5-2,1282582.0,Tom Rothe,79.0,90.0,bundesliga,2026-12-20
+5881268,8149.0,Union Berlin,3-5-2,1047670.0,Andrej Ilić,104.0,90.0,bundesliga,2026-12-20
+5881268,8149.0,Union Berlin,3-5-2,783585.0,Emmanuel Latte Lath,106.0,46.0,bundesliga,2026-12-20
+5881268,8226.0,Hoffenheim,3-1-4-2,178778.0,Oliver Baumann,11.0,90.0,bundesliga,2026-12-20
+5881268,8226.0,Hoffenheim,3-1-4-2,307317.0,Vladimír Coufal,33.0,87.0,bundesliga,2026-12-20
+5881268,8226.0,Hoffenheim,3-1-4-2,1225995.0,Robin Hranác,35.0,90.0,bundesliga,2026-12-20
+5881268,8226.0,Hoffenheim,3-1-4-2,727817.0,Koki Machida,37.0,90.0,bundesliga,2026-12-20
+5881268,8226.0,Hoffenheim,3-1-4-2,1478148.0,Leon Avdullahu,65.0,90.0,bundesliga,2026-12-20
+5881268,8226.0,Hoffenheim,3-1-4-2,1353000.0,Adam Daghim,72.0,90.0,bundesliga,2026-12-20
+5881268,8226.0,Hoffenheim,3-1-4-2,1338957.0,Bambasé Conté,74.0,72.0,bundesliga,2026-12-20
+5881268,8226.0,Hoffenheim,3-1-4-2,1445416.0,Mats Rots,76.0,90.0,bundesliga,2026-12-20
+5881268,8226.0,Hoffenheim,3-1-4-2,1073498.0,Patrick Wimmer,78.0,78.0,bundesliga,2026-12-20
+5881268,8226.0,Hoffenheim,3-1-4-2,969870.0,Adam Hložek,104.0,71.0,bundesliga,2026-12-20
+5881268,8226.0,Hoffenheim,3-1-4-2,1219540.0,Fisnik Asllani,106.0,72.0,bundesliga,2026-12-20
+5881267,10189.0,Schalke 04,3-4-2-1,287894.0,Loris Karius,11.0,90.0,bundesliga,2026-12-20
+5881267,10189.0,Schalke 04,3-4-2-1,1755657.0,Mertcan Ayhan,33.0,90.0,bundesliga,2026-12-20
+5881267,10189.0,Schalke 04,3-4-2-1,725655.0,Nikola Katić,35.0,90.0,bundesliga,2026-12-20
+5881267,10189.0,Schalke 04,3-4-2-1,794619.0,Hasan Kuruçay,37.0,90.0,bundesliga,2026-12-20
+5881267,10189.0,Schalke 04,3-4-2-1,1179182.0,Adrian Gantenbein,62.0,76.0,bundesliga,2026-12-20
+5881267,10189.0,Schalke 04,3-4-2-1,1249185.0,Soufian El-Faouzi,64.0,90.0,bundesliga,2026-12-20
+5881267,10189.0,Schalke 04,3-4-2-1,1155066.0,Satoshi Tanaka,66.0,70.0,bundesliga,2026-12-20
+5881267,10189.0,Schalke 04,3-4-2-1,861668.0,Dejan Ljubičić,68.0,70.0,bundesliga,2026-12-20
+5881267,10189.0,Schalke 04,3-4-2-1,469763.0,Kenan Karaman,84.0,90.0,bundesliga,2026-12-20
+5881267,10189.0,Schalke 04,3-4-2-1,620026.0,Hwang Hee-Chan,86.0,82.0,bundesliga,2026-12-20
+5881267,10189.0,Schalke 04,3-4-2-1,860056.0,Moussa Sylla,105.0,70.0,bundesliga,2026-12-20
+5881267,9788.0,Borussia Mönchengladbach,3-4-2-1,212873.0,Daniel Batz,11.0,90.0,bundesliga,2026-12-20
+5881267,9788.0,Borussia Mönchengladbach,3-4-2-1,566158.0,Kevin Diks,33.0,90.0,bundesliga,2026-12-20
+5881267,9788.0,Borussia Mönchengladbach,3-4-2-1,620917.0,Ko Itakura,35.0,46.0,bundesliga,2026-12-20
+5881267,9788.0,Borussia Mönchengladbach,3-4-2-1,1276331.0,Fabio Chiarodia,37.0,90.0,bundesliga,2026-12-20
+5881267,9788.0,Borussia Mönchengladbach,3-4-2-1,959696.0,Joseph Scally,62.0,90.0,bundesliga,2026-12-20
+5881267,9788.0,Borussia Mönchengladbach,3-4-2-1,1337143.0,Zento Uno,64.0,90.0,bundesliga,2026-12-20
+5881267,9788.0,Borussia Mönchengladbach,3-4-2-1,764507.0,Florian Neuhaus,66.0,46.0,bundesliga,2026-12-20
+5881267,9788.0,Borussia Mönchengladbach,3-4-2-1,1185902.0,Jens Castrop,68.0,90.0,bundesliga,2026-12-20
+5881267,9788.0,Borussia Mönchengladbach,3-4-2-1,501543.0,Franck Honorat,84.0,46.0,bundesliga,2026-12-20
+5881267,9788.0,Borussia Mönchengladbach,3-4-2-1,1793874.0,Wael Mohya,86.0,90.0,bundesliga,2026-12-20
+5881267,9788.0,Borussia Mönchengladbach,3-4-2-1,442728.0,Tim Kleindienst,105.0,81.0,bundesliga,2026-12-20
