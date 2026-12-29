@@ -16367,3 +16367,223 @@ match_id,team_id,team,formation,player_id,player,position_id,minutes,league,date
 5881267,9788.0,Borussia Mönchengladbach,3-4-2-1,501543.0,Franck Honorat,84.0,46.0,bundesliga,2026-12-20
 5881267,9788.0,Borussia Mönchengladbach,3-4-2-1,1793874.0,Wael Mohya,86.0,90.0,bundesliga,2026-12-20
 5881267,9788.0,Borussia Mönchengladbach,3-4-2-1,442728.0,Tim Kleindienst,105.0,81.0,bundesliga,2026-12-20
+5795575,10252.0,Aston Villa,4-2-3-1,1053679.0,Zion Suzuki,11.0,90.0,premier_league,2026-12-26
+5795575,10252.0,Aston Villa,4-2-3-1,729731.0,Matty Cash,32.0,66.0,premier_league,2026-12-26
+5795575,10252.0,Aston Villa,4-2-3-1,966021.0,Taylor Harwood-Bellis,34.0,90.0,premier_league,2026-12-26
+5795575,10252.0,Aston Villa,4-2-3-1,419664.0,Tyrone Mings,36.0,90.0,premier_league,2026-12-26
+5795575,10252.0,Aston Villa,4-2-3-1,966026.0,Ian Maatsen,38.0,90.0,premier_league,2026-12-26
+5795575,10252.0,Aston Villa,4-2-3-1,816325.0,Boubacar Kamara,64.0,90.0,premier_league,2026-12-26
+5795575,10252.0,Aston Villa,4-2-3-1,215384.0,Ross Barkley,66.0,90.0,premier_league,2026-12-26
+5795575,10252.0,Aston Villa,4-2-3-1,356406.0,John McGinn,83.0,90.0,premier_league,2026-12-26
+5795575,10252.0,Aston Villa,4-2-3-1,610184.0,Emiliano Buendía,85.0,66.0,premier_league,2026-12-26
+5795575,10252.0,Aston Villa,4-2-3-1,1520063.0,Johan Manzambi,87.0,90.0,premier_league,2026-12-26
+5795575,10252.0,Aston Villa,4-2-3-1,1197347.0,Nicolas Jackson,115.0,77.0,premier_league,2026-12-26
+5795575,8463.0,Leeds United,3-4-2-1,1187213.0,James Trafford,11.0,90.0,premier_league,2026-12-26
+5795575,8463.0,Leeds United,3-4-2-1,710158.0,James Justin,33.0,90.0,premier_league,2026-12-26
+5795575,8463.0,Leeds United,3-4-2-1,517346.0,Nico Elvedi,35.0,90.0,premier_league,2026-12-26
+5795575,8463.0,Leeds United,3-4-2-1,1250485.0,Tarik Muharemović,37.0,90.0,premier_league,2026-12-26
+5795575,8463.0,Leeds United,3-4-2-1,789646.0,Jayden Bogle,62.0,90.0,premier_league,2026-12-26
+5795575,8463.0,Leeds United,3-4-2-1,1080983.0,Ilia Gruev,64.0,62.0,premier_league,2026-12-26
+5795575,8463.0,Leeds United,3-4-2-1,935728.0,Ao Tanaka,66.0,90.0,premier_league,2026-12-26
+5795575,8463.0,Leeds United,3-4-2-1,1092403.0,Melvin Bard,68.0,62.0,premier_league,2026-12-26
+5795575,8463.0,Leeds United,3-4-2-1,820024.0,Sean Longstaff,84.0,90.0,premier_league,2026-12-26
+5795575,8463.0,Leeds United,3-4-2-1,494417.0,Harry Wilson,86.0,74.0,premier_league,2026-12-26
+5795575,8463.0,Leeds United,3-4-2-1,612150.0,Dominic Calvert-Lewin,105.0,90.0,premier_league,2026-12-26
+5795578,8668.0,Everton,4-2-3-1,303919.0,Jordan Pickford,11.0,90.0,premier_league,2026-12-26
+5795578,8668.0,Everton,4-2-3-1,1210384.0,Merlin Röhl,32.0,46.0,premier_league,2026-12-26
+5795578,8668.0,Everton,4-2-3-1,243138.0,James Tarkowski,34.0,90.0,premier_league,2026-12-26
+5795578,8668.0,Everton,4-2-3-1,1030829.0,Jarrad Branthwaite,36.0,90.0,premier_league,2026-12-26
+5795578,8668.0,Everton,4-2-3-1,874025.0,Vitaliy Mykolenko,38.0,90.0,premier_league,2026-12-26
+5795578,8668.0,Everton,4-2-3-1,1559637.0,Harrison Armstrong,64.0,90.0,premier_league,2026-12-26
+5795578,8668.0,Everton,4-2-3-1,982394.0,Hayden Hackney,66.0,76.0,premier_league,2026-12-26
+5795578,8668.0,Everton,4-2-3-1,1292833.0,Tyler Dibling,83.0,46.0,premier_league,2026-12-26
+5795578,8668.0,Everton,4-2-3-1,886016.0,Kiernan Dewsbury-Hall,85.0,90.0,premier_league,2026-12-26
+5795578,8668.0,Everton,4-2-3-1,312765.0,Jack Grealish,87.0,90.0,premier_league,2026-12-26
+5795578,8668.0,Everton,4-2-3-1,1398392.0,Thierno Barry,115.0,90.0,premier_league,2026-12-26
+5795578,8472.0,Sunderland,3-5-2,1125720.0,Robin Roefs,11.0,90.0,premier_league,2026-12-26
+5795578,8472.0,Sunderland,3-5-2,602304.0,Nordi Mukiele,33.0,90.0,premier_league,2026-12-26
+5795578,8472.0,Sunderland,3-5-2,754126.0,Kevin Danso,35.0,90.0,premier_league,2026-12-26
+5795578,8472.0,Sunderland,3-5-2,480253.0,Luke O'Nien,37.0,90.0,premier_league,2026-12-26
+5795578,8472.0,Sunderland,3-5-2,1067763.0,Trai Hume,71.0,90.0,premier_league,2026-12-26
+5795578,8472.0,Sunderland,3-5-2,1285866.0,Habib Diarra,73.0,82.0,premier_league,2026-12-26
+5795578,8472.0,Sunderland,3-5-2,1811265.0,Jules Ahoka,75.0,90.0,premier_league,2026-12-26
+5795578,8472.0,Sunderland,3-5-2,1359649.0,Noah Sadiki,77.0,90.0,premier_league,2026-12-26
+5795578,8472.0,Sunderland,3-5-2,600524.0,Reinildo,79.0,90.0,premier_league,2026-12-26
+5795578,8472.0,Sunderland,3-5-2,1421003.0,Timur Tuterov,104.0,71.0,premier_league,2026-12-26
+5795578,8472.0,Sunderland,3-5-2,1287010.0,Nilson Angulo,106.0,90.0,premier_league,2026-12-26
+5795579,9879.0,Fulham,4-2-3-1,215168.0,Bernd Leno,11.0,90.0,premier_league,2026-12-26
+5795579,9879.0,Fulham,4-2-3-1,469804.0,Kenny Tete,32.0,90.0,premier_league,2026-12-26
+5795579,9879.0,Fulham,4-2-3-1,1073980.0,David Affengruber,34.0,90.0,premier_league,2026-12-26
+5795579,9879.0,Fulham,4-2-3-1,877401.0,Calvin Bassey,36.0,90.0,premier_league,2026-12-26
+5795579,9879.0,Fulham,4-2-3-1,465750.0,Timothy Castagne,38.0,90.0,premier_league,2026-12-26
+5795579,9879.0,Fulham,4-2-3-1,540963.0,Sander Berge,64.0,90.0,premier_league,2026-12-26
+5795579,9879.0,Fulham,4-2-3-1,502420.0,Harrison Reed,66.0,46.0,premier_league,2026-12-26
+5795579,9879.0,Fulham,4-2-3-1,1631628.0,Macauley Zepa,83.0,62.0,premier_league,2026-12-26
+5795579,9879.0,Fulham,4-2-3-1,1508427.0,Manuel Ángel,85.0,46.0,premier_league,2026-12-26
+5795579,9879.0,Fulham,4-2-3-1,604785.0,Alex Iwobi,87.0,77.0,premier_league,2026-12-26
+5795579,9879.0,Fulham,4-2-3-1,1128945.0,Rodrigo Muniz,115.0,90.0,premier_league,2026-12-26
+5795579,10204.0,Brighton & Hove Albion,4-2-3-1,1131987.0,Bart Verbruggen,11.0,90.0,premier_league,2026-12-26
+5795579,10204.0,Brighton & Hove Albion,4-2-3-1,774448.0,Ferdi Kadıoğlu,32.0,90.0,premier_league,2026-12-26
+5795579,10204.0,Brighton & Hove Albion,4-2-3-1,1413996.0,Luka Vušković,34.0,90.0,premier_league,2026-12-26
+5795579,10204.0,Brighton & Hove Albion,4-2-3-1,796974.0,Pascal Struijk,36.0,90.0,premier_league,2026-12-26
+5795579,10204.0,Brighton & Hove Albion,4-2-3-1,613715.0,Olivier Boscagli,38.0,63.0,premier_league,2026-12-26
+5795579,10204.0,Brighton & Hove Albion,4-2-3-1,1586552.0,Chema Andrés,64.0,81.0,premier_league,2026-12-26
+5795579,10204.0,Brighton & Hove Albion,4-2-3-1,167008.0,Pascal Groß,66.0,90.0,premier_league,2026-12-26
+5795579,10204.0,Brighton & Hove Albion,4-2-3-1,1354561.0,Diego Gómez,83.0,71.0,premier_league,2026-12-26
+5795579,10204.0,Brighton & Hove Albion,4-2-3-1,1251334.0,Jack Hinshelwood,85.0,90.0,premier_league,2026-12-26
+5795579,10204.0,Brighton & Hove Albion,4-2-3-1,1134871.0,Maxim De Cuyper,87.0,81.0,premier_league,2026-12-26
+5795579,10204.0,Brighton & Hove Albion,4-2-3-1,1561249.0,Charalampos Kostoulas,115.0,71.0,premier_league,2026-12-26
+5795581,9902.0,Ipswich Town,4-3-3,512013.0,Christian Walton,11.0,90.0,premier_league,2026-12-26
+5795581,9902.0,Ipswich Town,4-3-3,1343053.0,Abdoul Ouattara,32.0,90.0,premier_league,2026-12-26
+5795581,9902.0,Ipswich Town,4-3-3,696443.0,Issa Diop,34.0,90.0,premier_league,2026-12-26
+5795581,9902.0,Ipswich Town,4-3-3,789578.0,Dara O'Shea,36.0,90.0,premier_league,2026-12-26
+5795581,9902.0,Ipswich Town,4-3-3,980381.0,Leif Davis,38.0,87.0,premier_league,2026-12-26
+5795581,9902.0,Ipswich Town,4-3-3,793255.0,Florentino,73.0,67.0,premier_league,2026-12-26
+5795581,9902.0,Ipswich Town,4-3-3,797594.0,Azor Matusiwa,75.0,90.0,premier_league,2026-12-26
+5795581,9902.0,Ipswich Town,4-3-3,556972.0,Saša Lukić,77.0,90.0,premier_league,2026-12-26
+5795581,9902.0,Ipswich Town,4-3-3,1265626.0,Abdul Fatawu,103.0,66.0,premier_league,2026-12-26
+5795581,9902.0,Ipswich Town,4-3-3,873559.0,Zian Flemming,105.0,67.0,premier_league,2026-12-26
+5795581,9902.0,Ipswich Town,4-3-3,914402.0,Jack Clarke,107.0,78.0,premier_league,2026-12-26
+5795581,9937.0,Brentford,4-2-3-1,806579.0,Ellery Balcombe,11.0,90.0,premier_league,2026-12-26
+5795581,9937.0,Brentford,4-2-3-1,1429912.0,Michael Kayode,32.0,90.0,premier_league,2026-12-26
+5795581,9937.0,Brentford,4-2-3-1,552718.0,Kristoffer Ajer,34.0,90.0,premier_league,2026-12-26
+5795581,9937.0,Brentford,4-2-3-1,919435.0,Sepp van den Berg,36.0,90.0,premier_league,2026-12-26
+5795581,9937.0,Brentford,4-2-3-1,1010426.0,Keane Lewis-Potter,38.0,72.0,premier_league,2026-12-26
+5795581,9937.0,Brentford,4-2-3-1,1157236.0,Yehor Yarmoliuk,64.0,59.0,premier_league,2026-12-26
+5795581,9937.0,Brentford,4-2-3-1,688273.0,Vitaly Janelt,66.0,90.0,premier_league,2026-12-26
+5795581,9937.0,Brentford,4-2-3-1,1250253.0,Dango Ouattara,83.0,59.0,premier_league,2026-12-26
+5795581,9937.0,Brentford,4-2-3-1,888912.0,Mikkel Damsgaard,85.0,72.0,premier_league,2026-12-26
+5795581,9937.0,Brentford,4-2-3-1,1171140.0,Jaidon Anthony,87.0,89.0,premier_league,2026-12-26
+5795581,9937.0,Brentford,4-2-3-1,1302005.0,Igor Thiago,115.0,90.0,premier_league,2026-12-26
+5795584,8586.0,Tottenham Hotspur,4-2-3-1,1341475.0,Antonín Kinský,11.0,90.0,premier_league,2026-12-26
+5795584,8586.0,Tottenham Hotspur,4-2-3-1,941573.0,Pedro Porro,32.0,90.0,premier_league,2026-12-26
+5795584,8586.0,Tottenham Hotspur,4-2-3-1,974618.0,Jan Paul van Hecke,34.0,90.0,premier_league,2026-12-26
+5795584,8586.0,Tottenham Hotspur,4-2-3-1,1097466.0,Micky van de Ven,36.0,90.0,premier_league,2026-12-26
+5795584,8586.0,Tottenham Hotspur,4-2-3-1,1052898.0,Destiny Udogie,38.0,90.0,premier_league,2026-12-26
+5795584,8586.0,Tottenham Hotspur,4-2-3-1,867414.0,Sandro Tonali,64.0,90.0,premier_league,2026-12-26
+5795584,8586.0,Tottenham Hotspur,4-2-3-1,1356312.0,Mateus Fernandes,66.0,90.0,premier_league,2026-12-26
+5795584,8586.0,Tottenham Hotspur,4-2-3-1,891743.0,Mohammed Kudus,83.0,81.0,premier_league,2026-12-26
+5795584,8586.0,Tottenham Hotspur,4-2-3-1,493165.0,James Maddison,85.0,74.0,premier_league,2026-12-26
+5795584,8586.0,Tottenham Hotspur,4-2-3-1,1636112.0,Lucá Williams-Barnett,87.0,74.0,premier_league,2026-12-26
+5795584,8586.0,Tottenham Hotspur,4-2-3-1,591734.0,Dominic Solanke,115.0,90.0,premier_league,2026-12-26
+5795584,8678.0,AFC Bournemouth,4-2-3-1,1067256.0,Djordje Petrović,11.0,90.0,premier_league,2026-12-26
+5795584,8678.0,AFC Bournemouth,4-2-3-1,160447.0,Adam Smith,32.0,86.0,premier_league,2026-12-26
+5795584,8678.0,AFC Bournemouth,4-2-3-1,959407.0,James Hill,34.0,90.0,premier_league,2026-12-26
+5795584,8678.0,AFC Bournemouth,4-2-3-1,1292092.0,António Silva,36.0,90.0,premier_league,2026-12-26
+5795584,8678.0,AFC Bournemouth,4-2-3-1,1177358.0,Adrien Truffert,38.0,81.0,premier_league,2026-12-26
+5795584,8678.0,AFC Bournemouth,4-2-3-1,729769.0,Tyler Adams,64.0,90.0,premier_league,2026-12-26
+5795584,8678.0,AFC Bournemouth,4-2-3-1,1233655.0,Alex Scott,66.0,81.0,premier_league,2026-12-26
+5795584,8678.0,AFC Bournemouth,4-2-3-1,789630.0,Marcus Tavernier,83.0,90.0,premier_league,2026-12-26
+5795584,8678.0,AFC Bournemouth,4-2-3-1,1460534.0,Junior Kroupi,85.0,63.0,premier_league,2026-12-26
+5795584,8678.0,AFC Bournemouth,4-2-3-1,794253.0,Justin Kluivert,87.0,62.0,premier_league,2026-12-26
+5795584,8678.0,AFC Bournemouth,4-2-3-1,1478295.0,Rayan,115.0,90.0,premier_league,2026-12-26
+5795580,8667.0,Hull City,4-3-3,1072068.0,Konstantinos Tzolakis,11.0,90.0,premier_league,2026-12-26
+5795580,8667.0,Hull City,4-3-3,1214915.0,Brooke Norton-Cuffy,32.0,90.0,premier_league,2026-12-26
+5795580,8667.0,Hull City,4-3-3,410836.0,Semi Ajayi,34.0,90.0,premier_league,2026-12-26
+5795580,8667.0,Hull City,4-3-3,295062.0,John Egan,36.0,90.0,premier_league,2026-12-26
+5795580,8667.0,Hull City,4-3-3,1428427.0,Nobel Mendy,38.0,54.0,premier_league,2026-12-26
+5795580,8667.0,Hull City,4-3-3,280507.0,Matt Crooks,73.0,72.0,premier_league,2026-12-26
+5795580,8667.0,Hull City,4-3-3,1137106.0,Lucas Gourna-Douath,75.0,90.0,premier_league,2026-12-26
+5795580,8667.0,Hull City,4-3-3,807930.0,Regan Slater,77.0,87.0,premier_league,2026-12-26
+5795580,8667.0,Hull City,4-3-3,1231090.0,Mohamed Belloumi,103.0,87.0,premier_league,2026-12-26
+5795580,8667.0,Hull City,4-3-3,1515977.0,Ilyas Ansah,105.0,72.0,premier_league,2026-12-26
+5795580,8667.0,Hull City,4-3-3,812982.0,Sorba Thomas,107.0,90.0,premier_league,2026-12-26
+5795580,8650.0,Liverpool,4-2-3-1,319784.0,Alisson Becker,11.0,90.0,premier_league,2026-12-26
+5795580,8650.0,Liverpool,4-2-3-1,966018.0,Jeremie Frimpong,32.0,71.0,premier_league,2026-12-26
+5795580,8650.0,Liverpool,4-2-3-1,568571.0,Joseph Gomez,34.0,90.0,premier_league,2026-12-26
+5795580,8650.0,Liverpool,4-2-3-1,1473534.0,Jérémy Jacquet,36.0,90.0,premier_league,2026-12-26
+5795580,8650.0,Liverpool,4-2-3-1,1195281.0,Miloš Kerkez,38.0,83.0,premier_league,2026-12-26
+5795580,8650.0,Liverpool,4-2-3-1,1436258.0,Trey Nyoni,64.0,90.0,premier_league,2026-12-26
+5795580,8650.0,Liverpool,4-2-3-1,831489.0,Alexis Mac Allister,66.0,90.0,premier_league,2026-12-26
+5795580,8650.0,Liverpool,4-2-3-1,1597668.0,Rio Ngumoha,83.0,82.0,premier_league,2026-12-26
+5795580,8650.0,Liverpool,4-2-3-1,846005.0,Dominik Szoboszlai,85.0,90.0,premier_league,2026-12-26
+5795580,8650.0,Liverpool,4-2-3-1,1553105.0,Víctor Muñoz,87.0,89.0,premier_league,2026-12-26
+5795580,8650.0,Liverpool,4-2-3-1,690107.0,Alexander Isak,115.0,90.0,premier_league,2026-12-26
+5795583,10261.0,Newcastle United,4-2-3-1,1186978.0,Lukás Hornícek,11.0,90.0,premier_league,2026-12-26
+5795583,10261.0,Newcastle United,4-2-3-1,1296763.0,Lewis Miley,32.0,90.0,premier_league,2026-12-26
+5795583,10261.0,Newcastle United,4-2-3-1,1137407.0,Malick Thiaw,34.0,72.0,premier_league,2026-12-26
+5795583,10261.0,Newcastle United,4-2-3-1,188058.0,Daniel Burn,36.0,90.0,premier_league,2026-12-26
+5795583,10261.0,Newcastle United,4-2-3-1,1197655.0,Lewis Hall,38.0,90.0,premier_league,2026-12-26
+5795583,10261.0,Newcastle United,4-2-3-1,1280132.0,Nico González,64.0,73.0,premier_league,2026-12-26
+5795583,10261.0,Newcastle United,4-2-3-1,1021929.0,Jacob Ramsey,66.0,90.0,premier_league,2026-12-26
+5795583,10261.0,Newcastle United,4-2-3-1,521148.0,Jacob Murphy,83.0,73.0,premier_league,2026-12-26
+5795583,10261.0,Newcastle United,4-2-3-1,535936.0,Joelinton,85.0,73.0,premier_league,2026-12-26
+5795583,10261.0,Newcastle United,4-2-3-1,760359.0,Harvey Barnes,87.0,85.0,premier_league,2026-12-26
+5795583,10261.0,Newcastle United,4-2-3-1,1444231.0,Matias Fernandez-Pardo,115.0,90.0,premier_league,2026-12-26
+5795583,8456.0,Manchester City,4-2-3-1,618878.0,Gianluigi Donnarumma,11.0,90.0,premier_league,2026-12-26
+5795583,8456.0,Manchester City,4-2-3-1,1362998.0,Abdukodir Khusanov,32.0,90.0,premier_league,2026-12-26
+5795583,8456.0,Manchester City,4-2-3-1,614006.0,Rúben Dias,34.0,90.0,premier_league,2026-12-26
+5795583,8456.0,Manchester City,4-2-3-1,844425.0,Marc Guéhi,36.0,90.0,premier_league,2026-12-26
+5795583,8456.0,Manchester City,4-2-3-1,1070712.0,Joško Gvardiol,38.0,90.0,premier_league,2026-12-26
+5795583,8456.0,Manchester City,4-2-3-1,1089691.0,Elliot Anderson,64.0,90.0,premier_league,2026-12-26
+5795583,8456.0,Manchester City,4-2-3-1,1561552.0,Ayyoub Bouaddi,66.0,90.0,premier_league,2026-12-26
+5795583,8456.0,Manchester City,4-2-3-1,933576.0,Antoine Semenyo,83.0,63.0,premier_league,2026-12-26
+5795583,8456.0,Manchester City,4-2-3-1,1137705.0,Enzo Fernández,85.0,64.0,premier_league,2026-12-26
+5795583,8456.0,Manchester City,4-2-3-1,942368.0,Jérémy Doku,87.0,81.0,premier_league,2026-12-26
+5795583,8456.0,Manchester City,4-2-3-1,737066.0,Erling Haaland,115.0,90.0,premier_league,2026-12-26
+5795576,8669.0,Coventry City,3-4-2-1,1187236.0,Carl Rushworth,11.0,90.0,premier_league,2026-12-27
+5795576,8669.0,Coventry City,3-4-2-1,1257648.0,Aurèle Amenda,33.0,74.0,premier_league,2026-12-27
+5795576,8669.0,Coventry City,3-4-2-1,1161885.0,Bobby Thomas,35.0,90.0,premier_league,2026-12-27
+5795576,8669.0,Coventry City,3-4-2-1,711357.0,Ethan Pinnock,37.0,90.0,premier_league,2026-12-27
+5795576,8669.0,Coventry City,3-4-2-1,1074750.0,Milan van Ewijk,62.0,90.0,premier_league,2026-12-27
+5795576,8669.0,Coventry City,3-4-2-1,845985.0,Victor Torp,64.0,74.0,premier_league,2026-12-27
+5795576,8669.0,Coventry City,3-4-2-1,775355.0,Gustavo Hamer,66.0,90.0,premier_league,2026-12-27
+5795576,8669.0,Coventry City,3-4-2-1,1613300.0,Stephen Mfuni,68.0,90.0,premier_league,2026-12-27
+5795576,8669.0,Coventry City,3-4-2-1,1025603.0,Tatsuhiro Sakamoto,84.0,90.0,premier_league,2026-12-27
+5795576,8669.0,Coventry City,3-4-2-1,955411.0,Yann Gboho,86.0,75.0,premier_league,2026-12-27
+5795576,8669.0,Coventry City,3-4-2-1,1524069.0,Sidiki Cherif,105.0,57.0,premier_league,2026-12-27
+5795576,8455.0,Chelsea,4-2-3-1,268375.0,Emiliano Martínez,11.0,90.0,premier_league,2026-12-27
+5795576,8455.0,Chelsea,4-2-3-1,1197250.0,Malo Gusto,32.0,75.0,premier_league,2026-12-27
+5795576,8455.0,Chelsea,4-2-3-1,1400216.0,Josh Acheampong,34.0,90.0,premier_league,2026-12-27
+5795576,8455.0,Chelsea,4-2-3-1,950485.0,Maxence Lacroix,36.0,90.0,premier_league,2026-12-27
+5795576,8455.0,Chelsea,4-2-3-1,988805.0,Pep Chavarría,38.0,90.0,premier_league,2026-12-27
+5795576,8455.0,Chelsea,4-2-3-1,156008.0,Jordan Henderson,64.0,90.0,premier_league,2026-12-27
+5795576,8455.0,Chelsea,4-2-3-1,1137668.0,Moisés Caicedo,66.0,75.0,premier_league,2026-12-27
+5795576,8455.0,Chelsea,4-2-3-1,1096353.0,Cole Palmer,83.0,90.0,premier_league,2026-12-27
+5795576,8455.0,Chelsea,4-2-3-1,883080.0,Morgan Rogers,85.0,90.0,premier_league,2026-12-27
+5795576,8455.0,Chelsea,4-2-3-1,843040.0,Pedro Neto,87.0,90.0,premier_league,2026-12-27
+5795576,8455.0,Chelsea,4-2-3-1,1021382.0,João Pedro,115.0,66.0,premier_league,2026-12-27
+5795582,10260.0,Manchester United,4-2-3-1,1178602.0,Senne Lammens,11.0,90.0,premier_league,2026-12-27
+5795582,10260.0,Manchester United,4-2-3-1,775539.0,Noussair Mazraoui,32.0,78.0,premier_league,2026-12-27
+5795582,10260.0,Manchester United,4-2-3-1,255610.0,Harry Maguire,34.0,90.0,premier_league,2026-12-27
+5795582,10260.0,Manchester United,4-2-3-1,362694.0,Luke Shaw,36.0,90.0,premier_league,2026-12-27
+5795582,10260.0,Manchester United,4-2-3-1,1526560.0,Patrick Dorgu,38.0,69.0,premier_league,2026-12-27
+5795582,10260.0,Manchester United,4-2-3-1,465960.0,Youri Tielemans,64.0,88.0,premier_league,2026-12-27
+5795582,10260.0,Manchester United,4-2-3-1,1292810.0,Kobbie Mainoo,66.0,90.0,premier_league,2026-12-27
+5795582,10260.0,Manchester United,4-2-3-1,923312.0,Bryan Mbeumo,83.0,79.0,premier_league,2026-12-27
+5795582,10260.0,Manchester United,4-2-3-1,422685.0,Bruno Fernandes,85.0,90.0,premier_league,2026-12-27
+5795582,10260.0,Manchester United,4-2-3-1,750032.0,Mason Mount,87.0,90.0,premier_league,2026-12-27
+5795582,10260.0,Manchester United,4-2-3-1,696365.0,Marcus Rashford,115.0,88.0,premier_league,2026-12-27
+5795582,10203.0,Nottingham Forest,3-4-2-1,181069.0,Matz Sels,11.0,90.0,premier_league,2026-12-27
+5795582,10203.0,Nottingham Forest,3-4-2-1,1391209.0,Jair Cunha,33.0,66.0,premier_league,2026-12-27
+5795582,10203.0,Nottingham Forest,3-4-2-1,1425182.0,Ousmane Diomande,35.0,90.0,premier_league,2026-12-27
+5795582,10203.0,Nottingham Forest,3-4-2-1,1458711.0,Murillo,37.0,90.0,premier_league,2026-12-27
+5795582,10203.0,Nottingham Forest,3-4-2-1,859282.0,Daniel Muñoz,62.0,46.0,premier_league,2026-12-27
+5795582,10203.0,Nottingham Forest,3-4-2-1,795371.0,Ibrahim Sangaré,64.0,90.0,premier_league,2026-12-27
+5795582,10203.0,Nottingham Forest,3-4-2-1,620027.0,Xaver Schlager,66.0,66.0,premier_league,2026-12-27
+5795582,10203.0,Nottingham Forest,3-4-2-1,1155130.0,Luca Netz,68.0,90.0,premier_league,2026-12-27
+5795582,10203.0,Nottingham Forest,3-4-2-1,1022649.0,Dan Ndoye,84.0,65.0,premier_league,2026-12-27
+5795582,10203.0,Nottingham Forest,3-4-2-1,789502.0,Morgan Gibbs-White,86.0,90.0,premier_league,2026-12-27
+5795582,10203.0,Nottingham Forest,3-4-2-1,1113903.0,Liam Delap,105.0,90.0,premier_league,2026-12-27
+5795577,9826.0,Crystal Palace,3-4-2-1,719330.0,Dean Henderson,11.0,90.0,premier_league,2026-12-27
+5795577,9826.0,Crystal Palace,3-4-2-1,950829.0,Chris Richards,33.0,90.0,premier_league,2026-12-27
+5795577,9826.0,Crystal Palace,3-4-2-1,696646.0,Axel Disasi,35.0,90.0,premier_league,2026-12-27
+5795577,9826.0,Crystal Palace,3-4-2-1,1664722.0,Jaydee Canvot,37.0,87.0,premier_league,2026-12-27
+5795577,9826.0,Crystal Palace,3-4-2-1,1477878.0,Anan Khalaili,62.0,90.0,premier_league,2026-12-27
+5795577,9826.0,Crystal Palace,3-4-2-1,1296650.0,Adam Wharton,64.0,90.0,premier_league,2026-12-27
+5795577,9826.0,Crystal Palace,3-4-2-1,621515.0,Daichi Kamada,66.0,90.0,premier_league,2026-12-27
+5795577,9826.0,Crystal Palace,3-4-2-1,1120224.0,Tyrick Mitchell,68.0,90.0,premier_league,2026-12-27
+5795577,9826.0,Crystal Palace,3-4-2-1,1329007.0,Darío Osorio,84.0,87.0,premier_league,2026-12-27
+5795577,9826.0,Crystal Palace,3-4-2-1,1047676.0,Yéremi Pino,86.0,90.0,premier_league,2026-12-27
+5795577,9826.0,Crystal Palace,3-4-2-1,860920.0,Edward Nketiah,105.0,67.0,premier_league,2026-12-27
+5795577,9825.0,Arsenal,4-3-3,562727.0,David Raya,11.0,90.0,premier_league,2026-12-27
+5795577,9825.0,Arsenal,4-3-3,776151.0,Ben White,32.0,56.0,premier_league,2026-12-27
+5795577,9825.0,Arsenal,4-3-3,955406.0,William Saliba,34.0,90.0,premier_league,2026-12-27
+5795577,9825.0,Arsenal,4-3-3,795179.0,Gabriel,36.0,90.0,premier_league,2026-12-27
+5795577,9825.0,Arsenal,4-3-3,1105912.0,Riccardo Calafiori,38.0,56.0,premier_league,2026-12-27
+5795577,9825.0,Arsenal,4-3-3,534670.0,Martin Ødegaard,73.0,90.0,premier_league,2026-12-27
+5795577,9825.0,Arsenal,4-3-3,654096.0,Declan Rice,75.0,90.0,premier_league,2026-12-27
+5795577,9825.0,Arsenal,4-3-3,574645.0,Mikel Merino,77.0,90.0,premier_league,2026-12-27
+5795577,9825.0,Arsenal,4-3-3,1635773.0,Max Dowman,103.0,57.0,premier_league,2026-12-27
+5795577,9825.0,Arsenal,4-3-3,749736.0,Kai Havertz,105.0,86.0,premier_league,2026-12-27
+5795577,9825.0,Arsenal,4-3-3,1157237.0,Christos Tzolis,107.0,70.0,premier_league,2026-12-27
